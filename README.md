@@ -8,6 +8,8 @@ Live view: https://rasad-sy.github.io
 - `assets/cs.css`, `assets/cs.js` - styles and scripts
 - `assets/video/RASAD_0N_*.mp4` + `assets/img/poster_0N.jpg` - the six service explainer videos (16:9, 1080p, narrated) and their posters; the tile order in `index.html` maps 1-6 to 01-06
 - `assets/img/` - logo, emblem, social image; `assets/fonts/` - self-hosted IBM Plex
+- `assets/cs-v5.css` - polish round of 29 Nov: X-button animation, the compact blocks (figures from IBM Cost of a Data Breach Report 2026, how we work, AML/CFT for banks with the map illustration, our name, free consultation)
+- Not brought over on purpose: the old overview and AML videos (their footage still says five services / carries grey-list and IMF claims not yet checked against primary pages), Verizon figures, the FR/DE languages
 - The old "Coming soon in Syria" poster picture is no longer on the page (it stays in git history, commit 66a63b7 and earlier)
 
 ## The full website (saved to the side)

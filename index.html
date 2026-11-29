@@ -16,6 +16,7 @@
 <link rel="icon" href="assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/cs.css">
+<link rel="stylesheet" href="assets/cs-v5.css">
 <script src="assets/cs.js" defer></script>
 </head>
 <body>
@@ -29,8 +30,8 @@
     <symbol id="i-consult" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/><circle cx="12" cy="12" r=".6"/></symbol>
     <symbol id="i-ai" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.6"/><path d="M9.5 4v3M14.5 4v3M9.5 17v3M14.5 17v3M4 9.5h3M4 14.5h3M17 9.5h3M17 14.5h3"/><path d="M9.9 14.3l1.4-4 1.4 4M10.3 13.1h2M14.4 10.3v4"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path d="M9 6.2v11.6l9.4-5.8z"/></symbol>
-    <!-- lens ring: scale circle with 16 ticks (turns slowly when a service is open) -->
-    <symbol id="i-ring" viewBox="-100 -100 200 200"><circle r="96" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8"/><path d="M0 -96V-85M0 96V85M96 0H85M-96 0H-85M67.9 -67.9l-7.8 7.8M-67.9 -67.9l7.8 7.8M67.9 67.9l-7.8 -7.8M-67.9 67.9l7.8 -7.8M36.7 -88.7l-4.2 10.1M-36.7 -88.7l4.2 10.1M36.7 88.7l-4.2 -10.1M-36.7 88.7l4.2 10.1M88.7 -36.7l-10.1 4.2M-88.7 -36.7l10.1 4.2M88.7 36.7l-10.1 -4.2M-88.7 36.7l10.1 4.2" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="square"/></symbol>
+    <!-- lens ring: scale circle with 16 ticks, every tick exactly on the circle and pointing at the centre (generated, r 96 to 82/88) -->
+    <symbol id="i-ring" viewBox="-100 -100 200 200"><circle r="96" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8"/><path d="M36.74 -88.69L33.68 -81.30M67.88 -67.88L62.23 -62.23M88.69 -36.74L81.30 -33.68M88.69 36.74L81.30 33.68M67.88 67.88L62.23 62.23M36.74 88.69L33.68 81.30M-36.74 88.69L-33.68 81.30M-67.88 67.88L-62.23 62.23M-88.69 36.74L-81.30 33.68M-88.69 -36.74L-81.30 -33.68M-67.88 -67.88L-62.23 -62.23M-36.74 -88.69L-33.68 -81.30" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M0.00 -96.00L0.00 -82.00M96.00 0.00L82.00 0.00M0.00 96.00L0.00 82.00M-96.00 0.00L-82.00 0.00" fill="none" stroke="currentColor" stroke-width="3.6"/></symbol>
   </defs>
 </svg>
 
@@ -142,6 +143,118 @@
         </ul>
       </li>
     </ol>
+  </section>
+
+  <!-- 01 · why it matters: three figures, every one with its source (IBM Cost of a Data Breach Report 2026, checked on IBM's own page 29 Nov 2026) -->
+  <section class="blk" id="figures" aria-labelledby="fig-h">
+    <header class="svc-head rv">
+      <p class="kick" aria-hidden="true">01</p>
+      <h2 id="fig-h"><span class="ar">لماذا يهمّ ذلك</span><span class="en" dir="ltr" lang="en">Why it matters</span></h2>
+    </header>
+    <ul class="figs">
+      <li class="fig rv">
+        <strong class="num" dir="ltr" data-count="4.99" data-dec="2" data-prefix="$" data-suffix="M">$4.99M</strong>
+        <div class="dots" data-n="50" data-a="50" data-cols="10" aria-hidden="true"></div>
+        <p class="unit"><span class="ar">كل نقطة ≈ 100,000 دولار</span><span class="en" dir="ltr" lang="en">1 dot ≈ $100,000</span></p>
+        <p class="what"><span class="ar">متوسط التكلفة العالمية لاختراق البيانات.</span><span class="en" dir="ltr" lang="en">Global average cost of a data breach.</span></p>
+        <p class="src" dir="ltr" lang="en">IBM · Cost of a Data Breach Report 2026</p>
+      </li>
+      <li class="fig rv">
+        <strong class="num" dir="ltr" data-count="247">247</strong>
+        <div class="dots" data-n="25" data-a="25" data-cols="5" aria-hidden="true"></div>
+        <p class="unit"><span class="ar">كل نقطة ≈ 10 أيام</span><span class="en" dir="ltr" lang="en">1 dot ≈ 10 days</span></p>
+        <p class="what"><span class="ar">يوماً في المتوسط لاكتشاف الاختراق النشط واحتوائه.</span><span class="en" dir="ltr" lang="en">Days on average to identify and contain an active breach.</span></p>
+        <p class="src" dir="ltr" lang="en">IBM · Cost of a Data Breach Report 2026</p>
+      </li>
+      <li class="fig rv">
+        <strong class="num" dir="ltr" data-count="92" data-suffix="%">92%</strong>
+        <div class="dots" data-n="100" data-a="92" data-cols="20" aria-hidden="true"></div>
+        <p class="unit"><span class="ar">كل نقطة = 1%</span><span class="en" dir="ltr" lang="en">1 dot = 1%</span></p>
+        <p class="what"><span class="ar">من المؤسسات التي أبلغت عن اختراق مرتبط بالذكاء الاصطناعي لم تكن لديها ضوابط وصول مناسبة للذكاء الاصطناعي.</span><span class="en" dir="ltr" lang="en">Of organisations that reported an AI-related breach lacked proper AI access controls.</span></p>
+        <p class="src" dir="ltr" lang="en">IBM · Cost of a Data Breach Report 2026</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 02 · how we work -->
+  <section class="blk" id="how" aria-labelledby="how-h">
+    <header class="svc-head rv">
+      <p class="kick" aria-hidden="true">02</p>
+      <h2 id="how-h"><span class="ar">نطاق واضح. نتائج واضحة.</span><span class="en" dir="ltr" lang="en">Clear scope. Clear results.</span></h2>
+      <p class="svc-tip"><span class="ar">كيف نعمل</span> <span class="en" dir="ltr" lang="en">How we work</span></p>
+    </header>
+    <ol class="steps">
+      <li class="step rv"><span class="n" aria-hidden="true">1</span><h3><span class="ar">نفهم</span><span class="en" dir="ltr" lang="en">Understand</span></h3><p><span class="ar">نبدأ بما يهمّك أكثر: أنظمتك ومعلوماتك وخدماتك الحيوية.</span><span class="en" dir="ltr" lang="en">We start with what matters most to you: your critical systems, information and services.</span></p></li>
+      <li class="step rv"><span class="n" aria-hidden="true">2</span><h3><span class="ar">نتفق على النطاق</span><span class="en" dir="ltr" lang="en">Agree the scope</span></h3><p><span class="ar">كل اختبار وتحقيق مخطّط له ومصرّح به كتابياً وتحت السيطرة.</span><span class="en" dir="ltr" lang="en">Every test and investigation is planned, authorized in writing and controlled.</span></p></li>
+      <li class="step rv"><span class="n" aria-hidden="true">3</span><h3><span class="ar">نقيّم</span><span class="en" dir="ltr" lang="en">Assess</span></h3><p><span class="ar">نكشف نقاط الضعف والمخاطر، مع الحفاظ على سرّية بياناتك في كل مرحلة.</span><span class="en" dir="ltr" lang="en">We find the weak spots and risks, with your data kept confidential at every stage.</span></p></li>
+      <li class="step rv"><span class="n" aria-hidden="true">4</span><h3><span class="ar">نعمل</span><span class="en" dir="ltr" lang="en">Act</span></h3><p><span class="ar">تحصل على تقرير واضح وخطة مرتّبة حسب الأولوية: ما يجب إصلاحه اليوم، وما يمكنه الانتظار.</span><span class="en" dir="ltr" lang="en">You get a clear report and a prioritized plan: what to fix today, and what can wait.</span></p></li>
+    </ol>
+  </section>
+
+  <!-- 03 · AML/CFT for banks (the old block, compact; no video and no grey-list / IMF claims until their sources are read on the primary pages) -->
+  <section class="blk" id="banks" aria-labelledby="bank-h">
+    <div class="banks-top">
+      <header class="bank-head rv">
+        <p class="kick" aria-hidden="true">03</p>
+        <p class="kicker-txt"><span class="ar">الامتثال لمكافحة غسل الأموال وتمويل الإرهاب</span> <span class="en" dir="ltr" lang="en">AML/CFT compliance</span></p>
+        <h2 id="bank-h"><span class="ar">المال النظيف يفتح الأبواب.</span><span class="en" dir="ltr" lang="en">Clean money opens doors.</span></h2>
+        <p class="bank-sub"><span class="ar">كل شريك مالي جديد يطرح سؤالاً واحداً: هل هذا المال نظيف؟ نساعد المصارف والمستثمرين والجهات الرقابية على الإجابة عنه.</span><span class="en" dir="ltr" lang="en">Every new financial partner asks one question: is this money clean? We help banks, investors and regulators answer it.</span></p>
+      </header>
+      <figure class="map rv">
+        <img src="assets/img/map-syria.svg" alt="" width="800" height="560" loading="lazy" decoding="async">
+        <figcaption><span class="ar">سوريا وشركاؤها (رسم توضيحي)</span> <span class="en" dir="ltr" lang="en">Syria and its partners (illustration)</span></figcaption>
+      </figure>
+    </div>
+    <h3 class="blk-sub rv"><span class="ar">ستة ضوابط. برنامج واحد.</span><span class="en" dir="ltr" lang="en">Six controls. One program.</span></h3>
+    <ol class="ctls">
+      <li class="ctl rv"><p class="ctl-top"><span class="n" aria-hidden="true">01</span><span class="abbr" dir="ltr">KYC</span></p><h4><span class="ar">اعرف عميلك</span><span class="en" dir="ltr" lang="en">Know your customer</span></h4><p><span class="ar">التحقق من الهوية ومصدر الأموال والغرض من الحساب.</span><span class="en" dir="ltr" lang="en">Verify identity, the source of funds and the purpose of the account.</span></p></li>
+      <li class="ctl rv"><p class="ctl-top"><span class="n" aria-hidden="true">02</span><span class="abbr" dir="ltr">KYB · UBO</span></p><h4><span class="ar">اعرف الشركة ومالكها</span><span class="en" dir="ltr" lang="en">Know the business and its owner</span></h4><p><span class="ar">التحقق من السجل التجاري وهيكل الملكية والمستفيد الحقيقي.</span><span class="en" dir="ltr" lang="en">Check registration, the ownership structure and the ultimate beneficial owner.</span></p></li>
+      <li class="ctl rv"><p class="ctl-top"><span class="n" aria-hidden="true">03</span></p><h4><span class="ar">فحص قوائم العقوبات</span><span class="en" dir="ltr" lang="en">Sanctions screening</span></h4><p><span class="ar">فحص كل اسم مقابل قوائم مجلس الأمن وقوائم <bdi>OFAC</bdi> والاتحاد الأوروبي والمملكة المتحدة، وإعادة الفحص مع كل تحديث.</span><span class="en" dir="ltr" lang="en">Screen every name against UN Security Council, OFAC, EU and UK lists, and re-check at every update.</span></p></li>
+      <li class="ctl rv"><p class="ctl-top"><span class="n" aria-hidden="true">04</span><span class="abbr" dir="ltr">PEP</span></p><h4><span class="ar">الأشخاص المعرّضون سياسياً</span><span class="en" dir="ltr" lang="en">Politically exposed persons</span></h4><p><span class="ar">أصحاب المناصب العامة الرفيعة وأقاربهم والمقرّبون منهم: مخاطر أعلى، تدقيق أكبر.</span><span class="en" dir="ltr" lang="en">Senior public roles, their family and close associates: higher risk, more checks.</span></p></li>
+      <li class="ctl rv"><p class="ctl-top"><span class="n" aria-hidden="true">05</span><span class="abbr" dir="ltr">EDD</span></p><h4><span class="ar">العناية الواجبة المعززة</span><span class="en" dir="ltr" lang="en">Enhanced due diligence</span></h4><p><span class="ar">حيث ترتفع المخاطر: مصدر الثروة، وموافقة الإدارة العليا، ومراجعة مستمرة أدق.</span><span class="en" dir="ltr" lang="en">Where risk is higher: source of wealth, senior management approval and closer ongoing review.</span></p></li>
+      <li class="ctl rv"><p class="ctl-top"><span class="n" aria-hidden="true">06</span></p><h4><span class="ar">مراقبة المعاملات</span><span class="en" dir="ltr" lang="en">Transaction monitoring</span></h4><p><span class="ar">رصد الأنماط غير الاعتيادية والإبلاغ عن المعاملات المشبوهة إلى وحدة المعلومات المالية.</span><span class="en" dir="ltr" lang="en">Flag unusual patterns and report suspicious transactions to the financial intelligence unit.</span></p></li>
+    </ol>
+    <h3 class="blk-sub rv"><span class="ar">ثلاثة مسارات. شريك واحد.</span><span class="en" dir="ltr" lang="en">Three tracks. One partner.</span></h3>
+    <div class="tracks">
+      <article class="track rv"><h4><span class="ar">البنوك والمؤسسات المالية</span><span class="en" dir="ltr" lang="en">Banks and financial institutions</span></h4><ul>
+        <li><span class="ar">فحص العملاء</span><span class="en" dir="ltr" lang="en">Customer screening</span></li>
+        <li><span class="ar">تقييم المخاطر</span><span class="en" dir="ltr" lang="en">Risk assessment</span></li>
+        <li><span class="ar">مراجعة أنظمة مكافحة غسل الأموال</span><span class="en" dir="ltr" lang="en">Reviews of AML systems</span></li>
+        <li><span class="ar">تطوير إجراءات الامتثال</span><span class="en" dir="ltr" lang="en">Developing compliance procedures</span></li></ul></article>
+      <article class="track rv"><h4><span class="ar">المستثمرون والشركات</span><span class="en" dir="ltr" lang="en">Investors and companies</span></h4><ul>
+        <li><span class="ar">التحقق من الشركاء والموردين</span><span class="en" dir="ltr" lang="en">Partner and supplier checks</span></li>
+        <li><span class="ar">فحص العقوبات</span><span class="en" dir="ltr" lang="en">Sanctions screening</span></li>
+        <li><span class="ar">الكشف عن المستفيدين الحقيقيين</span><span class="en" dir="ltr" lang="en">Identifying beneficial owners</span></li>
+        <li><span class="ar">تقييم مخاطر التعاملات التجارية</span><span class="en" dir="ltr" lang="en">Risk assessment of business deals</span></li></ul></article>
+      <article class="track rv"><h4><span class="ar">الجهات الحكومية والرقابية</span><span class="en" dir="ltr" lang="en">Government and regulators</span></h4><ul>
+        <li><span class="ar">التدريب والاستشارات الفنية</span><span class="en" dir="ltr" lang="en">Training and technical advice</span></li>
+        <li><span class="ar">تطوير آليات تقييم المخاطر</span><span class="en" dir="ltr" lang="en">Developing risk-assessment mechanisms</span></li>
+        <li><span class="ar">دعم بناء القدرات المؤسسية</span><span class="en" dir="ltr" lang="en">Building institutional capacity</span></li></ul></article>
+    </div>
+  </section>
+
+  <!-- 04 · our name -->
+  <section class="blk" id="about" aria-labelledby="about-h">
+    <div class="about-row">
+      <div class="name-art rv" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><span class="name-ar">رَصَد</span></div>
+      <div class="about-txt rv">
+        <p class="kick" aria-hidden="true">04</p>
+        <h2 id="about-h"><span class="ar">اسمنا يعني المراقبة.</span><span class="en" dir="ltr" lang="en">Our name means to watch.</span></h2>
+        <p class="about-p"><span class="ar">رصد شركة خدمات أمن سيبراني مقرّها دمشق. ومع إعادة البناء والتحوّل الرقمي، أصبح جزء أكبر من عمل المؤسسات في سوريا يعتمد على الأنظمة والبيانات والاتصالات. نساعدها على حمايتها جميعاً: بهدوء، وضمن اتفاقات واضحة، وبتوصيات قابلة للتنفيذ.</span><span class="en" dir="ltr" lang="en">RASAD is a cybersecurity services company based in Damascus. As organizations in Syria rebuild and reconnect, more of their work runs on systems, data and connections. We help them protect all three: calmly, within clear agreements, and with advice they can act on.</span></p>
+        <p class="etym"><span class="ar"><b>رَصَد</b>: راقَبَ وترقَّب. ومن الجذر نفسه جاءت كلمة <b>مَرصَد</b>.</span><span class="en" dir="ltr" lang="en"><bdi lang="ar">رَصَد</bdi>: to watch, to observe. From the same root comes <bdi lang="ar">مَرصَد</bdi> (marsad), an observatory.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · the free consultation (the product's own name, Takreer, is deliberately not printed here until Monthir confirms its exact form) -->
+  <section class="blk" id="talk" aria-labelledby="talk-h">
+    <div class="talk rv">
+      <p class="kick" aria-hidden="true">05</p>
+      <h2 id="talk-h"><span class="ar">احجز استشارتك المجانية</span><span class="en" dir="ltr" lang="en">Book your free consultation</span></h2>
+      <p class="talk-note"><span class="ar">جلسة سرّية مدتها 30 دقيقة</span><span class="sepdot" aria-hidden="true"></span><span class="en" dir="ltr" lang="en">A confidential 30-minute session</span></p>
+      <p class="talk-sub"><span class="ar">راسلنا واذكر قطاعك والمحور الذي تريد التركيز عليه.</span> <span class="en" dir="ltr" lang="en">Write to us with your sector and what you want to focus on.</span></p>
+      <a class="btn solid" href="mailto:Rasad.syria@gmail.com?subject=Free%20consultation"><span class="ar">راسلنا</span><span class="en" lang="en">Write to us</span></a>
+    </div>
   </section>
 
   <!-- logo, claim, platforms, mail -->

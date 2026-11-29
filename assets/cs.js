@@ -180,7 +180,7 @@
     const b = tileBtns[i], li = b.closest('li');
     $('#c-ar').textContent = $('.t-ar', li).textContent; $('#c-en').textContent = $('.t-en', li).textContent;
     const pl = $('.t-line', li); $('#c-par').textContent = $('.ar', pl).textContent; $('#c-pen').textContent = $('.en', pl).textContent;
-    $('#c-ico use').setAttribute('href', $('use', li).getAttribute('href'));
+    $('#c-ico use').setAttribute('href', $('.ico use', li).getAttribute('href'));   // the service icon (not the first <use>, which is the ring)
     const list = $('#c-what'), items = $$('.what > li', li).map(src => { const o = doc.createElement('li'); $$('span', src).forEach(sp => o.appendChild(sp.cloneNode(true))); return o; });
     list.replaceChildren(...items);
     const n = `0${i + 1}/06`; footBase = `SVC ${n}`; $('#c-idx').textContent = n; foot.textContent = footBase;
@@ -271,6 +271,24 @@
   const rvs = $$('.rv');
   $$('.tile.rv').forEach((el, i) => el.style.setProperty('--d', `${(i % 3) * 80}ms`));
   $$('.side.rv').forEach(el => el.style.setProperty('--d', '160ms'));
+  $$('.fig.rv, .step.rv, .ctl.rv, .track.rv').forEach((el, i) => el.style.setProperty('--d', `${(i % 4) * 90}ms`));
+
+  /* ===================================================================== figures: dot matrix (1 dot = a unit) and count-up when they scroll into view */
+  $$('.dots').forEach(d => {
+    const n = +d.dataset.n, a = +d.dataset.a; d.style.setProperty('--c', d.dataset.cols);
+    for (let i = 0; i < n; i++) { const e = doc.createElement('i'); if (i < a) { e.className = 'on'; e.style.setProperty('--k', `${Math.round(i * (900 / Math.max(a, 1)))}ms`); } d.appendChild(e); }
+  });
+  const fmt = (v, el) => `${el.dataset.prefix || ''}${v.toFixed(+el.dataset.dec || 0)}${el.dataset.suffix || ''}`;
+  function countUp(el) {
+    const end = +el.dataset.count; if (reduce) { el.textContent = fmt(end, el); return; }
+    const t0 = performance.now(), dur = 1100;
+    const step = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3); el.textContent = fmt(end * e, el); if (k < 1) requestAnimationFrame(step); };
+    el.textContent = fmt(0, el); requestAnimationFrame(step);
+  }
+  if ('IntersectionObserver' in window && !reduce) {
+    const fo = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('go'); $$('[data-count]', en.target).forEach(countUp); fo.unobserve(en.target); } }), { threshold: 0.35 });
+    $$('.fig').forEach(el => fo.observe(el));
+  } else $$('.fig').forEach(el => el.classList.add('go'));
   if ('IntersectionObserver' in window && !reduce) {
     const ro2 = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); ro2.unobserve(en.target); } }), { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
     rvs.forEach(el => ro2.observe(el));
