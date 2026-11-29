@@ -4,9 +4,11 @@ Current page: "coming soon in Syria" teaser. Static, dependency-free (HTML + CSS
 
 Live view: https://rasad-sy.github.io
 
-- `index.html` - the teaser (hero with the hidden dot, poster, services lens, platforms)
+- `index.html` - the teaser: hero with the hidden dot, the six services (hover / tap opens a card with a "Watch the video" button), logo, platforms
 - `assets/cs.css`, `assets/cs.js` - styles and scripts
-- `assets/img/` - logo, poster (1x and 2x), lens picture, social image; `assets/fonts/` - self-hosted IBM Plex
+- `assets/video/RASAD_0N_*.mp4` + `assets/img/poster_0N.jpg` - the six service explainer videos (16:9, 1080p, narrated) and their posters; the tile order in `index.html` maps 1-6 to 01-06
+- `assets/img/` - logo, emblem, social image; `assets/fonts/` - self-hosted IBM Plex
+- The old "Coming soon in Syria" poster picture is no longer on the page (it stays in git history, commit 66a63b7 and earlier)
 
 ## The full website (saved to the side)
 The complete previous site (Arabic/English/French/German, videos, AML/CFT section, Syria map, RASAD Briefing) is kept in this same repo on the branch `full-site-2026-11-22`.

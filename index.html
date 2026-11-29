@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self' mailto:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; base-uri 'self'; form-action 'self' mailto:">
 <title>رَصَد · RASAD | قريباً في سوريا · Coming soon in Syria</title>
 <meta name="description" content="رَصَد — قريباً في سوريا. RASAD — coming soon in Syria. We see it first.">
 <meta name="theme-color" content="#05080D">
@@ -28,6 +28,9 @@
     <symbol id="i-invest" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/><path d="M7.8 10.5a2.7 2.7 0 012.7-2.7"/></symbol>
     <symbol id="i-consult" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M15.6 8.4l-2.1 5.1-5.1 2.1 2.1-5.1z"/><circle cx="12" cy="12" r=".6"/></symbol>
     <symbol id="i-ai" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.6"/><path d="M9.5 4v3M14.5 4v3M9.5 17v3M14.5 17v3M4 9.5h3M4 14.5h3M17 9.5h3M17 14.5h3"/><path d="M9.9 14.3l1.4-4 1.4 4M10.3 13.1h2M14.4 10.3v4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M9 6.2v11.6l9.4-5.8z"/></symbol>
+    <!-- lens ring: scale circle with 16 ticks (turns slowly when a service is open) -->
+    <symbol id="i-ring" viewBox="-100 -100 200 200"><circle r="96" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="1.8"/><path d="M0 -96V-85M0 96V85M96 0H85M-96 0H-85M67.9 -67.9l-7.8 7.8M-67.9 -67.9l7.8 7.8M67.9 67.9l-7.8 -7.8M-67.9 67.9l7.8 -7.8M36.7 -88.7l-4.2 10.1M-36.7 -88.7l4.2 10.1M36.7 88.7l-4.2 -10.1M-36.7 88.7l4.2 10.1M88.7 -36.7l-10.1 4.2M-88.7 -36.7l10.1 4.2M88.7 36.7l-10.1 -4.2M-88.7 36.7l10.1 4.2" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="square"/></symbol>
   </defs>
 </svg>
 
@@ -49,31 +52,100 @@
     <div class="found" id="found" aria-live="polite">
       <h1><span class="ar">نراه أولاً.</span><span class="en" dir="ltr" lang="en">We see it first.</span></h1>
       <p class="soon"><span class="ar">قريباً في سوريا</span><span class="en" dir="ltr" lang="en">Coming soon in Syria</span></p>
-      <a class="down" href="#soon" aria-label="المزيد · More"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a>
+      <a class="down" href="#services" aria-label="خدماتنا · Our services"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a>
     </div>
   </section>
 
-  <section class="soon-sec" id="soon">
-    <div class="stage rv" id="stage">
-      <div class="aura" aria-hidden="true"></div>
-      <figure class="poster">
-        <div class="tilt" id="tilt">
-          <img class="poster-img" src="assets/img/coming-soon.jpg" srcset="assets/img/coming-soon.jpg 1080w, assets/img/coming-soon-2x.jpg 2160w" sizes="(min-width: 900px) min(760px, 58vw), 100vw" alt="Coming soon in Syria — رَصَد RASAD" width="1080" height="1350" decoding="async">
-          <div class="hots" id="hots" aria-hidden="true">
-            <span class="hot" data-i="0"></span><span class="hot" data-i="1"></span><span class="hot" data-i="2"></span>
-            <span class="hot" data-i="3"></span><span class="hot" data-i="4"></span><span class="hot" data-i="5"></span>
-          </div>
-        </div>
-      </figure>
-      <div class="slens" id="slens" aria-hidden="true">
-        <div class="glass"><img class="mag" id="slens-img" alt="" width="3200" height="1007" decoding="async"></div>
-        <svg class="ticks" viewBox="-100 -100 200 200" focusable="false"><circle r="97" class="ring"/><g class="spin"><path class="t" d="M0 -97V-91M0 97V91M97 0H91M-97 0H-91M68.6 -68.6l-4.2 4.2M-68.6 -68.6l4.2 4.2M68.6 68.6l-4.2 -4.2M-68.6 68.6l4.2 -4.2M25.1 -93.7l-1.5 5.6M-25.1 -93.7l1.5 5.6M25.1 93.7l-1.5 -5.6M-25.1 93.7l1.5 5.6M93.7 -25.1l-5.6 1.5M-93.7 -25.1l5.6 1.5M93.7 25.1l-5.6 -1.5M-93.7 25.1l5.6 -1.5"/></g></svg>
-        <i class="br tl"></i><i class="br tr"></i><i class="br bl"></i><i class="br brr"></i>
-        <span class="cross"></span>
-        <span class="ro" id="slens-ro">X 000 · Y 000</span>
-      </div>
-    </div>
+  <!-- the six services: the main feature. Hover / focus / tap opens the card, the card has the "Watch the video" button -->
+  <section class="svc" id="services" aria-labelledby="svc-h">
+    <header class="svc-head rv">
+      <h2 id="svc-h"><span class="ar">خدماتنا</span><span class="en" dir="ltr" lang="en">Our services</span></h2>
+      <p class="svc-tip"><span class="tip-fine"><span class="ar">مرّر فوق أي خدمة لتفاصيلها وفيديو الشرح.</span> <span class="en" dir="ltr" lang="en">Hover a service for details and its explainer video.</span></span><span class="tip-touch"><span class="ar">المس خدمة لتفاصيلها وفيديو الشرح.</span> <span class="en" dir="ltr" lang="en">Tap a service for details and its explainer video.</span></span></p>
+    </header>
+    <ol class="tiles" id="tiles">
+      <li class="tile rv">
+        <button type="button" class="tile-btn" data-i="0" data-video="assets/video/RASAD_01_Cybersecurity.mp4" data-poster="assets/img/poster_01.jpg" aria-controls="card" aria-expanded="false">
+          <span class="ico-wrap" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><svg class="ico" viewBox="0 0 24 24"><use href="#i-cyber"/></svg></span>
+          <span class="t-names"><span class="ar t-ar">الأمن السيبراني</span><span class="en t-en" dir="ltr" lang="en">Cybersecurity</span></span>
+          <span class="t-num" aria-hidden="true">01</span>
+          <span class="t-line"><span class="ar">حماية الشبكات والأنظمة والتطبيقات والبيانات.</span><span class="en" dir="ltr" lang="en">Protecting your networks, systems, applications and data.</span></span>
+          <span class="t-play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        </button>
+        <ul class="vh what">
+          <li><span class="ar">نختبر دفاعاتك</span><span class="en" dir="ltr" lang="en">We test your defences</span></li>
+          <li><span class="ar">ضمن نطاق مصرّح به</span><span class="en" dir="ltr" lang="en">within an authorized scope</span></li>
+        </ul>
+      </li>
+      <li class="tile rv">
+        <button type="button" class="tile-btn" data-i="1" data-video="assets/video/RASAD_02_Information_Security.mp4" data-poster="assets/img/poster_02.jpg" aria-controls="card" aria-expanded="false">
+          <span class="ico-wrap" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><svg class="ico" viewBox="0 0 24 24"><use href="#i-info"/></svg></span>
+          <span class="t-names"><span class="ar t-ar">أمن المعلومات</span><span class="en t-en" dir="ltr" lang="en">Information Security</span></span>
+          <span class="t-num" aria-hidden="true">02</span>
+          <span class="t-line"><span class="ar">حماية المعلومات نفسها.</span><span class="en" dir="ltr" lang="en">Protecting the information itself.</span></span>
+          <span class="t-play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        </button>
+        <ul class="vh what">
+          <li><span class="ar">نصنّفها حسب الحساسية</span><span class="en" dir="ltr" lang="en">We classify it by sensitivity</span></li>
+          <li><span class="ar">ننظّم صلاحيات الوصول</span><span class="en" dir="ltr" lang="en">We organize who can access what</span></li>
+        </ul>
+      </li>
+      <li class="tile rv">
+        <button type="button" class="tile-btn" data-i="2" data-video="assets/video/RASAD_03_Risk_Assessment.mp4" data-poster="assets/img/poster_03.jpg" aria-controls="card" aria-expanded="false">
+          <span class="ico-wrap" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><svg class="ico" viewBox="0 0 24 24"><use href="#i-risk"/></svg></span>
+          <span class="t-names"><span class="ar t-ar">تقييم المخاطر</span><span class="en t-en" dir="ltr" lang="en">Risk Assessment</span></span>
+          <span class="t-num" aria-hidden="true">03</span>
+          <span class="t-line"><span class="ar">نوضّح لك من أين تبدأ.</span><span class="en" dir="ltr" lang="en">Showing you where to act first.</span></span>
+          <span class="t-play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        </button>
+        <ul class="vh what">
+          <li><span class="ar">نسلّمك خطة مرتّبة حسب الأولوية</span><span class="en" dir="ltr" lang="en">We deliver a prioritized plan</span></li>
+        </ul>
+      </li>
+      <li class="tile rv">
+        <button type="button" class="tile-btn" data-i="3" data-video="assets/video/RASAD_04_Digital_Forensics.mp4" data-poster="assets/img/poster_04.jpg" aria-controls="card" aria-expanded="false">
+          <span class="ico-wrap" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><svg class="ico" viewBox="0 0 24 24"><use href="#i-invest"/></svg></span>
+          <span class="t-names"><span class="ar t-ar">التحقيقات الرقمية</span><span class="en t-en" dir="ltr" lang="en">Digital Investigations</span></span>
+          <span class="t-num" aria-hidden="true">04</span>
+          <span class="t-line"><span class="ar">نجيب عمّا حدث فعلاً.</span><span class="en" dir="ltr" lang="en">Answering what really happened.</span></span>
+          <span class="t-play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        </button>
+        <ul class="vh what">
+          <li><span class="ar">نجمع الأدلة ونحفظها</span><span class="en" dir="ltr" lang="en">We collect and preserve evidence</span></li>
+          <li><span class="ar">نعيد بناء التسلسل الزمني</span><span class="en" dir="ltr" lang="en">We rebuild the timeline</span></li>
+        </ul>
+      </li>
+      <li class="tile rv">
+        <button type="button" class="tile-btn" data-i="4" data-video="assets/video/RASAD_05_Security_Consulting.mp4" data-poster="assets/img/poster_05.jpg" aria-controls="card" aria-expanded="false">
+          <span class="ico-wrap" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><svg class="ico" viewBox="0 0 24 24"><use href="#i-consult"/></svg></span>
+          <span class="t-names"><span class="ar t-ar">الاستشارات الأمنية</span><span class="en t-en" dir="ltr" lang="en">Security Consulting</span></span>
+          <span class="t-num" aria-hidden="true">05</span>
+          <span class="t-line"><span class="ar">نساعدك على التخطيط واتخاذ القرار.</span><span class="en" dir="ltr" lang="en">Helping you plan and decide.</span></span>
+          <span class="t-play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        </button>
+        <ul class="vh what">
+          <li><span class="ar">نعدّ خطط الأمن والأزمات</span><span class="en" dir="ltr" lang="en">We prepare security and crisis plans</span></li>
+        </ul>
+      </li>
+      <li class="tile rv">
+        <button type="button" class="tile-btn" data-i="5" data-video="assets/video/RASAD_06_AI_Services.mp4" data-poster="assets/img/poster_06.jpg" aria-controls="card" aria-expanded="false">
+          <span class="ico-wrap" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><svg class="ico" viewBox="0 0 24 24"><use href="#i-ai"/></svg></span>
+          <span class="t-names"><span class="ar t-ar">خدمات الذكاء الاصطناعي</span><span class="en t-en" dir="ltr" lang="en">AI Services</span></span>
+          <span class="t-num" aria-hidden="true">06</span>
+          <span class="t-line"><span class="ar">الذكاء الاصطناعي أساس كل عمل اليوم. نساعدك على استخدامه بأمان.</span><span class="en" dir="ltr" lang="en">AI is the basis of every business today. We help you use it safely.</span></span>
+          <span class="t-play" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span>
+        </button>
+        <ul class="vh what">
+          <li><span class="ar">مساعدون خاصّون بالعربية والإنجليزية يعملون على مستنداتك</span><span class="en" dir="ltr" lang="en">Private Arabic-English assistants on your own documents</span></li>
+          <li><span class="ar">بحث في المستندات وأتمتة لسير العمل</span><span class="en" dir="ltr" lang="en">Document search and workflow automation</span></li>
+          <li><span class="ar">اختبارات مصرّح بها واستجابة للحوادث بمساعدة الذكاء الاصطناعي</span><span class="en" dir="ltr" lang="en">AI-assisted authorized testing and incident support</span></li>
+          <li><span class="ar">والمزيد</span><span class="en" dir="ltr" lang="en">and more</span></li>
+        </ul>
+      </li>
+    </ol>
+  </section>
 
+  <!-- logo, claim, platforms, mail -->
+  <section class="brand-sec" id="soon">
     <div class="side rv">
       <img src="assets/img/logo-v8-gold.svg" alt="رَصَد RASAD" class="lockup" width="360" height="196">
       <p class="claim"><span class="ar">نرصد دائماً، لتبقى محمياً دائماً.</span><span class="en" dir="ltr" lang="en">Always watching, so you're always protected.</span></p>
@@ -90,101 +162,37 @@
       <p class="contact"><a href="mailto:Rasad.syria@gmail.com"><span class="ar">تواصل معنا</span> <span class="en" lang="en">Talk to us</span></a></p>
     </div>
   </section>
-
-  <section class="svc" id="services" aria-labelledby="svc-h">
-    <header class="svc-head rv">
-      <h2 id="svc-h"><span class="ar">خدماتنا</span><span class="en" dir="ltr" lang="en">Our services</span></h2>
-      <p class="svc-tip"><span class="tip-fine"><span class="ar">مرّر فوق خدمات الصورة لتكبيرها.</span> <span class="en" dir="ltr" lang="en">Hover the services on the poster to zoom in.</span></span><span class="tip-touch"><span class="ar">المس خدمة لتكبيرها.</span> <span class="en" dir="ltr" lang="en">Tap a service to zoom in.</span></span></p>
-    </header>
-    <ol class="tiles" id="tiles">
-      <li class="tile rv">
-        <button type="button" class="tile-btn" data-i="0" aria-controls="card" aria-expanded="false">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cyber"/></svg>
-          <span class="t-num" aria-hidden="true">01</span>
-          <span class="t-names"><span class="ar t-ar">الأمن السيبراني</span><span class="en t-en" dir="ltr" lang="en">Cybersecurity</span></span>
-          <span class="t-line"><span class="ar">حماية الشبكات والأنظمة والتطبيقات والبيانات.</span><span class="en" dir="ltr" lang="en">Protecting your networks, systems, applications and data.</span></span>
-        </button>
-        <ul class="vh what">
-          <li><span class="ar">نختبر دفاعاتك</span><span class="en" dir="ltr" lang="en">We test your defences</span></li>
-          <li><span class="ar">ضمن نطاق مصرّح به</span><span class="en" dir="ltr" lang="en">within an authorized scope</span></li>
-        </ul>
-      </li>
-      <li class="tile rv">
-        <button type="button" class="tile-btn" data-i="1" aria-controls="card" aria-expanded="false">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-info"/></svg>
-          <span class="t-num" aria-hidden="true">02</span>
-          <span class="t-names"><span class="ar t-ar">أمن المعلومات</span><span class="en t-en" dir="ltr" lang="en">Information Security</span></span>
-          <span class="t-line"><span class="ar">حماية المعلومات نفسها.</span><span class="en" dir="ltr" lang="en">Protecting the information itself.</span></span>
-        </button>
-        <ul class="vh what">
-          <li><span class="ar">نصنّفها حسب الحساسية</span><span class="en" dir="ltr" lang="en">We classify it by sensitivity</span></li>
-          <li><span class="ar">ننظّم صلاحيات الوصول</span><span class="en" dir="ltr" lang="en">We organize who can access what</span></li>
-        </ul>
-      </li>
-      <li class="tile rv">
-        <button type="button" class="tile-btn" data-i="2" aria-controls="card" aria-expanded="false">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-risk"/></svg>
-          <span class="t-num" aria-hidden="true">03</span>
-          <span class="t-names"><span class="ar t-ar">تقييم المخاطر</span><span class="en t-en" dir="ltr" lang="en">Risk Assessment</span></span>
-          <span class="t-line"><span class="ar">نوضّح لك من أين تبدأ.</span><span class="en" dir="ltr" lang="en">Showing you where to act first.</span></span>
-        </button>
-        <ul class="vh what">
-          <li><span class="ar">نسلّمك خطة مرتّبة حسب الأولوية</span><span class="en" dir="ltr" lang="en">We deliver a prioritized plan</span></li>
-        </ul>
-      </li>
-      <li class="tile rv">
-        <button type="button" class="tile-btn" data-i="3" aria-controls="card" aria-expanded="false">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-invest"/></svg>
-          <span class="t-num" aria-hidden="true">04</span>
-          <span class="t-names"><span class="ar t-ar">التحقيقات الرقمية</span><span class="en t-en" dir="ltr" lang="en">Digital Investigations</span></span>
-          <span class="t-line"><span class="ar">نجيب عمّا حدث فعلاً.</span><span class="en" dir="ltr" lang="en">Answering what really happened.</span></span>
-        </button>
-        <ul class="vh what">
-          <li><span class="ar">نجمع الأدلة ونحفظها</span><span class="en" dir="ltr" lang="en">We collect and preserve evidence</span></li>
-          <li><span class="ar">نعيد بناء التسلسل الزمني</span><span class="en" dir="ltr" lang="en">We rebuild the timeline</span></li>
-        </ul>
-      </li>
-      <li class="tile rv">
-        <button type="button" class="tile-btn" data-i="4" aria-controls="card" aria-expanded="false">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-consult"/></svg>
-          <span class="t-num" aria-hidden="true">05</span>
-          <span class="t-names"><span class="ar t-ar">الاستشارات الأمنية</span><span class="en t-en" dir="ltr" lang="en">Security Consulting</span></span>
-          <span class="t-line"><span class="ar">نساعدك على التخطيط واتخاذ القرار.</span><span class="en" dir="ltr" lang="en">Helping you plan and decide.</span></span>
-        </button>
-        <ul class="vh what">
-          <li><span class="ar">نعدّ خطط الأمن والأزمات</span><span class="en" dir="ltr" lang="en">We prepare security and crisis plans</span></li>
-        </ul>
-      </li>
-      <li class="tile rv">
-        <button type="button" class="tile-btn" data-i="5" aria-controls="card" aria-expanded="false">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ai"/></svg>
-          <span class="t-num" aria-hidden="true">06</span>
-          <span class="t-names"><span class="ar t-ar">خدمات الذكاء الاصطناعي</span><span class="en t-en" dir="ltr" lang="en">AI Services</span></span>
-          <span class="t-line"><span class="ar">الذكاء الاصطناعي أساس كل عمل اليوم. نساعدك على استخدامه بأمان.</span><span class="en" dir="ltr" lang="en">AI is the basis of every business today. We help you use it safely.</span></span>
-        </button>
-        <ul class="vh what">
-          <li><span class="ar">مساعدون خاصّون بالعربية والإنجليزية يعملون على مستنداتك</span><span class="en" dir="ltr" lang="en">Private Arabic-English assistants on your own documents</span></li>
-          <li><span class="ar">بحث في المستندات وأتمتة لسير العمل</span><span class="en" dir="ltr" lang="en">Document search and workflow automation</span></li>
-          <li><span class="ar">اختبارات مصرّح بها واستجابة للحوادث بمساعدة الذكاء الاصطناعي</span><span class="en" dir="ltr" lang="en">AI-assisted authorized testing and incident support</span></li>
-          <li><span class="ar">والمزيد</span><span class="en" dir="ltr" lang="en">and more</span></li>
-        </ul>
-      </li>
-    </ol>
-  </section>
 </main>
 
-<!-- the service card: filled by cs.js from the list above (single source of text) -->
+<!-- the service card: filled by cs.js from the list above (single source of text). On PC it unfolds over the hovered tile; on phone it is a bottom sheet. -->
 <aside class="card" id="card" role="region" aria-live="polite" aria-label="Service details · تفاصيل الخدمة">
+  <i class="br tl" aria-hidden="true"></i><i class="br tr" aria-hidden="true"></i><i class="br bl" aria-hidden="true"></i><i class="br brr" aria-hidden="true"></i>
   <button type="button" class="card-x" id="card-x" aria-label="إغلاق · Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <header class="c-head">
-    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" id="c-ico"><use href="#i-cyber"/></svg>
+    <span class="ico-wrap big" aria-hidden="true"><svg class="ring"><use href="#i-ring"/></svg><svg class="ico" viewBox="0 0 24 24" id="c-ico"><use href="#i-cyber"/></svg></span>
     <div class="c-names"><h3 class="ar" id="c-ar"></h3><p class="en" dir="ltr" lang="en" id="c-en"></p></div>
     <span class="c-idx" id="c-idx" aria-hidden="true">01/06</span>
   </header>
   <p class="c-prom"><span class="ar" id="c-par"></span><span class="en" dir="ltr" lang="en" id="c-pen"></span></p>
   <ul class="c-what" id="c-what"></ul>
+  <button type="button" class="watch" id="watch">
+    <span class="w-media" aria-hidden="true"><img class="w-thumb" id="w-img" alt="" width="1280" height="720" decoding="async"><span class="w-play"><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></span></span>
+    <span class="w-txt"><span class="ar">شاهد الفيديو</span><span class="en" dir="ltr" lang="en">Watch the video</span></span>
+  </button>
   <footer class="c-foot" aria-hidden="true" id="c-foot">SVC 01/06</footer>
 </aside>
+
+<!-- the video player: native dialog, one video element, nothing loads before the first click -->
+<dialog class="player" id="player" aria-labelledby="p-title">
+  <div class="p-bar">
+    <h3 id="p-title"><span class="ar" id="p-ar"></span><span class="en" dir="ltr" lang="en" id="p-en"></span></h3>
+    <button type="button" class="p-x" id="p-x" aria-label="إغلاق · Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="p-frame">
+    <video id="p-video" controls playsinline preload="none" width="1920" height="1080"></video>
+    <p class="p-miss" id="p-miss" hidden><span class="ar">الفيديو قريباً</span><span class="en" dir="ltr" lang="en">Video coming soon</span></p>
+  </div>
+</dialog>
 
 <footer class="page-foot"><span class="en" dir="ltr" lang="en">© 2026 RASAD · Damascus, Syria</span></footer>
 </body>

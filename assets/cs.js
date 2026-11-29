@@ -1,10 +1,10 @@
-// RASAD coming-soon teaser v3 (22 Nov 2026).
+// RASAD coming-soon teaser v4 (29 Nov 2026).
 // 1) One fixed canvas: the RASAD dot field covers the whole screen (edge to edge, every size) and carries on behind the whole page.
 //    Phone: a gold lens follows the finger. PC: the field is a 3D plane that tilts with the mouse; the lens magnifies like glass; a radar sweep
 //    crosses the field; finding the one hidden dot sends a gold shockwave. Only inside the lens (or under the sweep as a hint) does the dot show signal red.
 //    Redraws only while something moves (hero in view, pointer, scroll, easing); no per-dot strings or objects (dots are batched by alpha level).
-// 2) The services lens: six invisible hotspots over the six service cells of the poster, plus the list below (tap, Tab and arrow keys). A round gold-ringed
-//    magnifier (2.2x, from a sharp crop of the master picture) and a compact card, filled from the list's own text (single source of text, nothing invented).
+// 2) The six services (the main feature): hover / focus / tap opens a navy-glass card over the tile (bottom sheet on phone) with a "Watch the video" button;
+//    the button opens one native <dialog> player. Card text is read from the list in index.html (single source of text, nothing invented).
 (() => {
   'use strict';
   const doc = document;
@@ -169,120 +169,103 @@
   if (reduce) win();
   wake(3000);
 
-  /* ===================================================================== the services lens */
-  const stage = $('#stage'), tiltEl = $('#tilt'), slens = $('#slens'), mag = $('#slens-img'), ro = $('#slens-ro'), card = $('#card');
-  const hots = $$('.hot'), tileBtns = $$('.tile-btn'), tilesEl = $('#tiles');
-  const Z = 2.2, BAND_TOP = 1010, BAND_AR = 1007 / 3200;       // the lens image is the bottom of the master picture: poster y 1010..1350
-  // the six service cells in poster units (1080 x 1350): where the text sits (scan range) and its centre line, measured from the picture
-  const CELL = [
-    { x0: 60, x1: 276, cy: 1171 }, { x0: 388, x1: 680, cy: 1170 }, { x0: 752, x1: 1004, cy: 1170 },
-    { x0: 56, x1: 340, cy: 1237 }, { x0: 388, x1: 710, cy: 1237 }, { x0: 750, x1: 1034, cy: 1238 }];
-  let cur = -1, curX = 0, hideT = 0, pinned = false, lastPT = 'mouse', rafS = 0;
+  /* ===================================================================== the six services: card + explainer video */
+  const card = $('#card'), tilesEl = $('#tiles'), tileBtns = $$('.tile-btn'), watch = $('#watch'), wimg = $('#w-img'), foot = $('#c-foot');
+  const player = $('#player'), pv = $('#p-video'), pmiss = $('#p-miss');
+  let cur = -1, hideT = 0, pinned = false, focusPin = false, muteFocus = false, lastPT = 'mouse', rafS = 0, opener = null, footBase = 'SVC 01/06';
   const sheetQ = matchMedia('(max-width: 899px), (pointer: coarse)');
-  const pad3 = n => String(n).padStart(3, '0');
+  const pad3 = n => String(clamp(n, 0, 999)).padStart(3, '0');
 
-  function fill(i) {
-    const li = tileBtns[i].closest('li');
+  function fill(i) {                                           // card text is read from the list in index.html (single source of text)
+    const b = tileBtns[i], li = b.closest('li');
     $('#c-ar').textContent = $('.t-ar', li).textContent; $('#c-en').textContent = $('.t-en', li).textContent;
     const pl = $('.t-line', li); $('#c-par').textContent = $('.ar', pl).textContent; $('#c-pen').textContent = $('.en', pl).textContent;
     $('#c-ico use').setAttribute('href', $('use', li).getAttribute('href'));
     const list = $('#c-what'), items = $$('.what > li', li).map(src => { const o = doc.createElement('li'); $$('span', src).forEach(sp => o.appendChild(sp.cloneNode(true))); return o; });
     list.replaceChildren(...items);
-    const n = `0${i + 1}/06`; $('#c-idx').textContent = n; $('#c-foot').textContent = `SVC ${n}`;
+    const n = `0${i + 1}/06`; footBase = `SVC ${n}`; $('#c-idx').textContent = n; foot.textContent = footBase;
+    if (wimg.getAttribute('src') !== b.dataset.poster) { wimg.classList.remove('bad'); wimg.src = b.dataset.poster; }
   }
-  function geoLens(i, px) {                                    // poster units -> stage pixels; the lens centre and the magnified picture follow
-    const Wp = tiltEl.offsetWidth, k = Wp / 1080, c = CELL[i], D = slens.offsetWidth;
-    const x = clamp(px, c.x0 + 30, c.x1 - 30), X = x * k, Y = c.cy * k;
-    slens.style.transform = `translate(${(X - D / 2).toFixed(1)}px, ${(Y - D / 2).toFixed(1)}px)`;
-    const mw = Wp * Z; mag.style.width = `${mw.toFixed(1)}px`;
-    mag.style.transform = `translate(${(D / 2 - x * k * Z).toFixed(1)}px, ${(D / 2 - (c.cy - BAND_TOP) * k * Z).toFixed(1)}px)`;
-    const txt = `X ${pad3(Math.round((x / 1080) * 1000))} · Y ${pad3(Math.round((c.cy / 1350) * 1000))}`; ro.textContent = txt; $('#c-foot').textContent = `SVC 0${i + 1}/06 · ${txt}`;
-    return { X, Y, D, k };
-  }
-  function placeCard(a) {                                      // a = anchor rect in the viewport
-    if (sheetQ.matches) { card.style.left = ''; card.style.top = ''; card.removeAttribute('data-v'); return; }
-    const cw = card.offsetWidth, ch = card.offsetHeight, gap = 38, vw = innerWidth, vh = innerHeight;
-    const above = a.t - gap - ch, below = a.t + a.h + gap;
-    let top, v = '';
-    if (above >= 12) { top = above; v = 'above'; } else if (below + ch <= vh - 12) { top = below; v = 'below'; } else { top = clamp(a.t + a.h / 2 - ch / 2, 12, vh - ch - 12); }
-    let left = clamp(a.l + a.w / 2 - cw / 2, 12, vw - cw - 12);
-    if (!v) { left = a.l - 28 - cw >= 12 ? a.l - 28 - cw : Math.min(a.l + a.w + 28, vw - cw - 12); }
-    const tx = clamp(a.l + a.w / 2 - left, 26, cw - 26);
+  wimg.addEventListener('error', () => wimg.classList.add('bad'));   // poster missing: the strip shows just the play button
+  function placeCard(a) {                                      // a = the tile rect in the viewport. PC: the card unfolds over the tile. Phone: CSS bottom sheet.
+    if (sheetQ.matches) { card.style.left = ''; card.style.top = ''; card.style.width = ''; return; }
+    const vw = innerWidth, vh = innerHeight, w = Math.min(clamp(a.w + 20, 340, 620), vw - 24);
+    card.style.width = `${w.toFixed(0)}px`;
+    const ch = card.offsetHeight;
+    const left = clamp(a.l + a.w / 2 - w / 2, 12, vw - w - 12), top = clamp(a.t - 12, 12, Math.max(12, vh - ch - 12));
     card.style.left = `${left.toFixed(0)}px`; card.style.top = `${top.toFixed(0)}px`;
-    card.style.setProperty('--tx', `${tx.toFixed(0)}px`); card.style.setProperty('--ox', `${tx.toFixed(0)}px`);
-    card.style.setProperty('--oy', v === 'below' ? '0%' : '100%'); card.style.setProperty('--dy', v === 'below' ? '-8px' : '8px');
-    if (v) card.dataset.v = v; else card.removeAttribute('data-v');
   }
   function show(i, o) {
-    o = o || {}; clearTimeout(hideT);
-    const wasOn = slens.classList.contains('on'); cur = i; if (o.pin !== undefined) pinned = o.pin;
+    o = o || {}; clearTimeout(hideT); cur = i;
+    if (o.pin !== undefined) { pinned = o.pin; focusPin = !!o.focus; }
     fill(i);
-    const c = CELL[i], px = o.px !== undefined ? o.px : (c.x0 + c.x1) / 2; curX = px;
-    const sr = stage.getBoundingClientRect(), k = sr.width / 1080, cyV = sr.top + c.cy * k, inView = cyV > 60 && cyV < innerHeight - 30;
-    let anchor;
-    if (inView) {
-      if (!wasOn) slens.classList.add('snap');
-      const gl = geoLens(i, px);
-      slens.classList.add('on'); stage.classList.add('lens-on');
-      if (!wasOn) { void slens.offsetWidth; requestAnimationFrame(() => slens.classList.remove('snap')); }
-      anchor = { l: sr.left + gl.X - gl.D / 2, t: sr.top + gl.Y - gl.D / 2, w: gl.D, h: gl.D };
-      tiltEl.style.setProperty('--rx', '0deg'); tiltEl.style.setProperty('--ry', '0deg');
-    } else {
-      slens.classList.remove('on'); stage.classList.remove('lens-on');
-      const r = tileBtns[i].getBoundingClientRect(); anchor = { l: r.left, t: r.top, w: r.width, h: r.height };
-    }
-    placeCard(anchor);
+    const r = tileBtns[i].getBoundingClientRect(); placeCard({ l: r.left, t: r.top, w: r.width, h: r.height });
     card.classList.add('on');
-    hots.forEach((h, j) => h.classList.toggle('on', j === i && inView)); tileBtns.forEach((b, j) => b.setAttribute('aria-expanded', j === i ? 'true' : 'false'));
+    tileBtns.forEach((b, j) => b.setAttribute('aria-expanded', j === i ? 'true' : 'false'));
   }
-  function hide() {
-    cur = -1; pinned = false; clearTimeout(hideT);
-    slens.classList.remove('on'); stage.classList.remove('lens-on'); card.classList.remove('on');
-    hots.forEach(h => h.classList.remove('on')); tileBtns.forEach(b => b.setAttribute('aria-expanded', 'false'));
-    tiltEl.style.removeProperty('--rx'); tiltEl.style.removeProperty('--ry');
+  function hide(restore) {
+    const was = cur; cur = -1; pinned = false; focusPin = false; clearTimeout(hideT);
+    if (restore && was >= 0 && card.contains(doc.activeElement)) { muteFocus = true; tileBtns[was].focus({ preventScroll: true }); muteFocus = false; }
+    card.classList.remove('on'); tileBtns.forEach(b => b.setAttribute('aria-expanded', 'false'));
   }
-  const later = ms => { clearTimeout(hideT); hideT = setTimeout(() => { if (!pinned) hide(); }, ms || 130); };
-  const unitsX = (e) => { const r = tiltEl.getBoundingClientRect(); return ((e.clientX - r.left) / r.width) * 1080; };
+  const later = ms => { clearTimeout(hideT); hideT = setTimeout(() => { if (!pinned) hide(); }, ms || 200); };
+  const overCard = e => { if (!card.classList.contains('on')) return false; const r = card.getBoundingClientRect(); return e.clientX >= r.left - 2 && e.clientX <= r.right + 2 && e.clientY >= r.top - 2 && e.clientY <= r.bottom + 2; };
 
-  addEventListener('pointerdown', e => { lastPT = e.pointerType || 'mouse'; if (cur >= 0 && !card.contains(e.target) && !e.target.closest('.hot, .tile-btn')) hide(); }, { passive: true, capture: true });
-  hots.forEach(h => {
-    const i = +h.dataset.i;
-    const over = e => { if (e.pointerType === 'touch') return; show(i, { px: unitsX(e), pin: false }); };
-    h.addEventListener('pointerenter', over); h.addEventListener('pointermove', over);
-    h.addEventListener('pointerleave', e => { if (e.pointerType !== 'touch') later(); });
-    h.addEventListener('click', () => { if (lastPT === 'touch' || lastPT === 'pen') { if (cur === i && card.classList.contains('on')) hide(); else show(i, { pin: true }); } });
-  });
+  addEventListener('pointerdown', e => { lastPT = e.pointerType || 'mouse'; if (cur >= 0 && !card.contains(e.target) && !e.target.closest('.tile-btn')) hide(); }, { passive: true, capture: true });
   tileBtns.forEach((b, i) => {
     b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') show(i, { pin: false }); });
-    b.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') later(); });
-    b.addEventListener('focus', () => { if (b.matches(':focus-visible')) show(i, { pin: true }); });
-    b.addEventListener('click', () => { if (lastPT === 'mouse' && !(cur === i && pinned)) show(i, { pin: true }); else if (cur === i && card.classList.contains('on') && pinned) hide(); else show(i, { pin: true }); });
+    b.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !overCard(e)) later(); });
+    b.addEventListener('focus', () => { if (!muteFocus && b.matches(':focus-visible')) show(i, { pin: true, focus: true }); });
+    b.addEventListener('click', e => {
+      if (e.detail === 0) { show(i, { pin: true }); watch.focus({ preventScroll: true }); return; }          // keyboard / screen reader: straight to the Watch button
+      if (lastPT === 'mouse') { show(i, { pin: true }); return; }
+      if (cur === i && card.classList.contains('on')) hide(); else show(i, { pin: true });                  // touch: tap toggles the sheet
+    });
   });
-  $('#card-x').addEventListener('click', hide);
-  addEventListener('keydown', e => { if (e.key === 'Escape' && cur >= 0) { hide(); } });
-  tilesEl.addEventListener('keydown', e => {                    // arrow keys move between the six services (RTL: Left = next)
+  card.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') clearTimeout(hideT); });
+  card.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && !pinned) later(); });
+  $('#card-x').addEventListener('click', () => hide(true));
+  doc.addEventListener('focusin', e => { if (cur >= 0 && focusPin && !card.contains(e.target) && !tileBtns.includes(e.target)) hide(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && cur >= 0 && !player.open) hide(true); });
+  tilesEl.addEventListener('keydown', e => {                    // Tab goes from the open tile into its card; arrow keys move between the six (RTL: Left = next)
     const i = tileBtns.indexOf(doc.activeElement); if (i < 0) return;
+    if (e.key === 'Tab' && !e.shiftKey && cur === i && card.classList.contains('on')) { e.preventDefault(); watch.focus({ preventScroll: true }); return; }
     const nc = getComputedStyle(tilesEl).gridTemplateColumns.split(' ').length || 1; let j = i;
     if (e.key === 'ArrowLeft') j = i + 1; else if (e.key === 'ArrowRight') j = i - 1; else if (e.key === 'ArrowDown') j = i + nc; else if (e.key === 'ArrowUp') j = i - nc; else if (e.key === 'Home') j = 0; else if (e.key === 'End') j = 5; else return;
     e.preventDefault(); if (j >= 0 && j < 6) tileBtns[j].focus();
   });
-  const refresh = () => { rafS = 0; if (cur >= 0) show(cur, { px: curX }); };
+  watch.addEventListener('keydown', e => {
+    if (e.key !== 'Tab' || cur < 0) return;
+    if (e.shiftKey) { e.preventDefault(); tileBtns[cur].focus(); } else if (cur < 5) { e.preventDefault(); tileBtns[cur + 1].focus(); }
+  });
+  const refresh = () => { rafS = 0; if (cur < 0) return; const r = tileBtns[cur].getBoundingClientRect(); if (!sheetQ.matches && (r.bottom < 0 || r.top > innerHeight)) { hide(); return; } show(cur); };
   addEventListener('scroll', () => { if (cur >= 0 && !rafS) rafS = requestAnimationFrame(refresh); }, { passive: true });
   addEventListener('resize', () => { if (cur >= 0) refresh(); });
-  // soft 3D tilt of the picture (PC): follows the pointer, flattens while the lens is open
-  if (!reduce) {
-    let rt3 = 0;
-    stage.addEventListener('pointermove', e => {
-      if (e.pointerType === 'touch' || cur >= 0 || rt3) return;
-      rt3 = requestAnimationFrame(() => { rt3 = 0; const r = stage.getBoundingClientRect(), nx = ((e.clientX - r.left) / r.width - 0.5) * 2, ny = ((e.clientY - r.top) / r.height - 0.5) * 2;
-        tiltEl.style.setProperty('--ry', `${(nx * 5).toFixed(2)}deg`); tiltEl.style.setProperty('--rx', `${(-ny * 3.5).toFixed(2)}deg`); });
-    });
-    stage.addEventListener('pointerleave', () => { if (cur < 0) { tiltEl.style.removeProperty('--rx'); tiltEl.style.removeProperty('--ry'); } });
+  if (matchMedia('(pointer: fine)').matches) {                  // live readout in the card footer follows the pointer (per mille of the card)
+    let rr = 0;
+    card.addEventListener('pointermove', e => { if (rr) return; rr = requestAnimationFrame(() => { rr = 0; if (cur < 0) return; const r = card.getBoundingClientRect(); foot.textContent = `${footBase} · X ${pad3(Math.round(((e.clientX - r.left) / r.width) * 1000))} · Y ${pad3(Math.round(((e.clientY - r.top) / r.height) * 1000))}`; }); });
   }
-  // the sharp lens picture loads only when the poster is near
-  if ('IntersectionObserver' in window) {
-    const lo = new IntersectionObserver(es => { if (es.some(x => x.isIntersecting)) { mag.src = 'assets/img/services-zoom.jpg'; lo.disconnect(); } }, { rootMargin: '900px 0px' }); lo.observe(stage);
-  } else mag.src = 'assets/img/services-zoom.jpg';
+
+  /* ----- the video player: one native dialog, one video element (so only one video can ever play) ----- */
+  function showMissing() { pv.pause(); pv.hidden = true; pmiss.hidden = false; }
+  watch.addEventListener('click', () => {
+    if (cur < 0) return;
+    const b = tileBtns[cur], li = b.closest('li'); opener = b;
+    $('#p-ar').textContent = $('.t-ar', li).textContent; $('#p-en').textContent = $('.t-en', li).textContent;
+    pmiss.hidden = true; pv.hidden = false; pv.poster = b.dataset.poster; pv.src = b.dataset.video;
+    hide(); player.showModal();
+    fetch(b.dataset.video, { method: 'HEAD' }).then(r => { if (!r.ok && player.open && opener === b) showMissing(); }).catch(() => {});   // file not there yet: say so at once
+    if (!reduce) { const p = pv.play(); if (p && p.catch) p.catch(() => {}); }                                                                  // started by the click; with reduced motion the visitor presses play
+  });
+  pv.addEventListener('error', () => { if (pv.getAttribute('src')) showMissing(); });
+  $('#p-x').addEventListener('click', () => player.close());
+  player.addEventListener('click', e => { if (e.target === player) player.close(); });                      // click on the dark backdrop
+  player.addEventListener('close', () => {
+    pv.pause(); pv.removeAttribute('src'); pv.removeAttribute('poster'); pv.load();
+    const o = opener; opener = null;
+    if (o && o.isConnected) { muteFocus = true; o.focus({ preventScroll: true }); muteFocus = false; }
+  });
+
 
   /* ===================================================================== scroll reveal */
   const rvs = $$('.rv');
