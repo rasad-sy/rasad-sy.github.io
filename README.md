@@ -9,7 +9,8 @@ Live view: https://rasad-sy.github.io
 - `assets/video/RASAD_0N_*.mp4` + `assets/img/poster_0N.jpg` - the six service explainer videos (16:9, 1080p, narrated) and their posters; the tile order in `index.html` maps 1-6 to 01-06
 - `assets/img/` - logo, emblem, social image; `assets/fonts/` - self-hosted IBM Plex
 - `assets/cs-v5.css` - polish round of 29 Nov: X-button animation, the compact blocks (figures from IBM Cost of a Data Breach Report 2026, how we work, AML/CFT for banks with the map illustration, our name, free consultation)
-- Not brought over on purpose: the old overview and AML videos (their footage still says five services / carries grey-list and IMF claims not yet checked against primary pages), Verizon figures, the FR/DE languages
+- Not brought over on purpose: the old overview and AML videos (their footage still says five services / carries grey-list and IMF claims not yet checked against primary pages), Verizon figures, the old dots emblem.
+- `assets/cs-lang.css` and the language module in `assets/cs.js` - four languages (Arabic, English, French, German), one at a time like the old site: every text exists four times in `index.html` (`class="ar" lang="ar|en|fr|de"`), the switch top right shows one of them and sets `dir` (Arabic right-to-left, others left-to-right). Choice order: `?lang=` link, last choice (localStorage), browser language, Arabic.
 - The old "Coming soon in Syria" poster picture is no longer on the page (it stays in git history, commit 66a63b7 and earlier)
 
 ## The full website (saved to the side)

@@ -16,6 +16,37 @@
   const TAU = 6.2832;
   const GOLD = '212,170,92', DOTC = '196,206,218', WAVEC = '232,196,120';
 
+  /* ===================================================================== language: Arabic / English / French / German (one at a time, like the old site) */
+  const LANGS = ['ar', 'en', 'fr', 'de'], KEY = 'rasad-lang';
+  const TITLES = { ar: 'رَصَد · RASAD | قريباً في سوريا', en: 'RASAD · رَصَد | Coming soon in Syria', fr: 'RASAD · رَصَد | Bientôt en Syrie', de: 'RASAD · رَصَد | Bald in Syrien' };
+  const DESCS = { ar: 'رَصَد — قريباً في سوريا. نراه أولاً.', en: 'RASAD — coming soon in Syria. We see it first.', fr: 'RASAD — bientôt en Syrie. Nous le voyons en premier.', de: 'RASAD — bald in Syrien. Wir sehen es zuerst.' };
+  const CLOSE = { ar: 'إغلاق', en: 'Close', fr: 'Fermer', de: 'Schließen' };
+  const ARIA = [                                              // [selector, text per language]
+    ['#card-x', CLOSE], ['#p-x', CLOSE],
+    ['#card', { ar: 'تفاصيل الخدمة', en: 'Service details', fr: 'Détails du service', de: 'Details zur Leistung' }],
+    ['.down', { ar: 'خدماتنا', en: 'Our services', fr: 'Nos services', de: 'Unsere Leistungen' }],
+    ['.follow', { ar: 'تابعنا', en: 'Follow us', fr: 'Suivez-nous', de: 'Folgen Sie uns' }]
+  ];
+  const langBtns = $$('[data-set-lang]');
+  function setLang(lang, save) {
+    const h = doc.documentElement;
+    h.setAttribute('data-lang', lang); h.setAttribute('lang', lang); h.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+    if (save) { try { localStorage.setItem(KEY, lang); } catch (e) { /* storage may be blocked */ } }
+    langBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
+    ARIA.forEach(([s, t]) => { const el = $(s); if (el) el.setAttribute('aria-label', t[lang]); });
+    doc.title = TITLES[lang]; const m = $('meta[name="description"]'); if (m) m.setAttribute('content', DESCS[lang]);
+    if (typeof refit === 'function') refit();                  // the open card (if any) is re-placed for the new text
+  }
+  const pickLang = () => {                                     // a shared ?lang=de link, then the last choice, then the browser's language; Arabic first otherwise
+    const q = /[?&]lang=([a-z]{2})/i.exec(location.search); if (q && LANGS.includes(q[1].toLowerCase())) return q[1].toLowerCase();
+    let s = null; try { s = localStorage.getItem(KEY); } catch (e) { /* ignore */ }
+    if (LANGS.includes(s)) return s;
+    for (const l of (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''])) { const c = String(l).slice(0, 2).toLowerCase(); if (LANGS.includes(c)) return c; }
+    return 'ar';
+  };
+  langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.setLang, true)));
+  var refit;                                                   // set below, once the card exists
+
   /* ===================================================================== the dot field */
   const cv = $('#field'), g = cv.getContext('2d');
   const hunt = $('#hunt'), hint = $('#hint'), found = $('#found'), btn = $('#reveal'), hud = $('#hud');
@@ -178,8 +209,9 @@
 
   function fill(i) {                                           // card text is read from the list in index.html (single source of text)
     const b = tileBtns[i], li = b.closest('li');
-    $('#c-ar').textContent = $('.t-ar', li).textContent; $('#c-en').textContent = $('.t-en', li).textContent;
-    const pl = $('.t-line', li); $('#c-par').textContent = $('.ar', pl).textContent; $('#c-pen').textContent = $('.en', pl).textContent;
+    const cl = n => n.cloneNode(true);                           // every language variant is copied; the page's language rule shows the right one
+    $('#c-ar').replaceChildren(...$$('.t-names .ar', li).map(cl));
+    $('#c-prom').replaceChildren(...$$('.t-line .ar', li).map(cl));
     $('#c-ico use').setAttribute('href', $('.ico use', li).getAttribute('href'));   // the service icon (not the first <use>, which is the ring)
     const list = $('#c-what'), items = $$('.what > li', li).map(src => { const o = doc.createElement('li'); $$('span', src).forEach(sp => o.appendChild(sp.cloneNode(true))); return o; });
     list.replaceChildren(...items);
@@ -241,6 +273,8 @@
   const refresh = () => { rafS = 0; if (cur < 0) return; const r = tileBtns[cur].getBoundingClientRect(); if (!sheetQ.matches && (r.bottom < 0 || r.top > innerHeight)) { hide(); return; } show(cur); };
   addEventListener('scroll', () => { if (cur >= 0 && !rafS) rafS = requestAnimationFrame(refresh); }, { passive: true });
   addEventListener('resize', () => { if (cur >= 0) refresh(); });
+  refit = () => { if (cur >= 0) show(cur); };
+  setLang(pickLang(), false);
   if (matchMedia('(pointer: fine)').matches) {                  // live readout in the card footer follows the pointer (per mille of the card)
     let rr = 0;
     card.addEventListener('pointermove', e => { if (rr) return; rr = requestAnimationFrame(() => { rr = 0; if (cur < 0) return; const r = card.getBoundingClientRect(); foot.textContent = `${footBase} · X ${pad3(Math.round(((e.clientX - r.left) / r.width) * 1000))} · Y ${pad3(Math.round(((e.clientY - r.top) / r.height) * 1000))}`; }); });
@@ -251,7 +285,7 @@
   watch.addEventListener('click', () => {
     if (cur < 0) return;
     const b = tileBtns[cur], li = b.closest('li'); opener = b;
-    $('#p-ar').textContent = $('.t-ar', li).textContent; $('#p-en').textContent = $('.t-en', li).textContent;
+    $('#p-title').replaceChildren(...$$('.t-names .ar', li).map(n => n.cloneNode(true)));
     pmiss.hidden = true; pv.hidden = false; pv.poster = b.dataset.poster; pv.src = b.dataset.video;
     hide(); player.showModal();
     fetch(b.dataset.video, { method: 'HEAD' }).then(r => { if (!r.ok && player.open && opener === b) showMissing(); }).catch(() => {});   // file not there yet: say so at once

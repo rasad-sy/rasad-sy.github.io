@@ -1,0 +1,28 @@
+/* Four languages, one at a time (Arabic / English / French / German), like the old site.
+   Every text exists four times in index.html, each copy marked lang="ar|en|fr|de" and class "ar" (= the primary text style).
+   Only the copy that matches <html data-lang> is shown. English, French and German switch the page to left-to-right. */
+html[data-lang="ar"] .ar[lang]:not([lang="ar"]),
+html[data-lang="en"] .ar[lang]:not([lang="en"]),
+html[data-lang="fr"] .ar[lang]:not([lang="fr"]),
+html[data-lang="de"] .ar[lang]:not([lang="de"]) { display: none !important; }
+.sep, .sepdot { display: none; }                               /* the old "Arabic · English" separators */
+html[dir="ltr"] .ar { font-weight: 500 !important; }           /* the Latin face has 400 and 500; 700 would be faked */
+.ar[lang="de"], .ar[lang="fr"] { hyphens: manual; overflow-wrap: break-word; }
+
+/* the language switch: fixed, always reachable */
+.langs { position: fixed; z-index: 70; top: max(14px, env(safe-area-inset-top)); right: 14px; display: flex; gap: 2px; padding: 3px; border-radius: 999px; direction: ltr; border: 1px solid rgba(212, 170, 92, .3); background: rgba(5, 8, 13, .66); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 6px 24px rgba(0, 0, 0, .35); }
+.langs button { min-width: 34px; height: 30px; padding: 0 9px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: 500 11px/1 PlexMono, monospace; letter-spacing: .08em; cursor: pointer; transition: background .25s, color .25s, box-shadow .25s; }
+.langs button[lang="ar"] { font: 700 13px/1 PlexAr, system-ui, sans-serif; letter-spacing: 0; padding-bottom: 2px; }
+.langs button:hover { color: var(--paper); background: rgba(212, 170, 92, .16); }
+.langs button[aria-pressed="true"] { background: var(--gold); color: var(--night); box-shadow: 0 0 14px rgba(212, 170, 92, .4); }
+.langs button:focus-visible { outline: 2px solid var(--paper); outline-offset: 2px; }
+@media (hover: none), (pointer: coarse) { .langs button { height: 34px; } }
+@media (min-width: 900px) { .langs { top: 26px; right: 28px; } .langs button { min-width: 38px; height: 32px; font-size: 12px; } }
+
+/* left-to-right mode: what was written for right-to-left */
+html[dir="ltr"] .card-x { left: auto; right: 10px; }
+html[dir="ltr"] .ctl-top { justify-content: flex-start; }
+@media (min-width: 900px) {
+  html[dir="ltr"] .bank-head .kick, html[dir="ltr"] .about-txt .kick { justify-content: flex-start; }
+  html[dir="ltr"] .about-txt h2 { align-items: flex-start; }
+}
