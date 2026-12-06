@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>RASAD (رَصَد) — Updates &amp; Insights</title>
+  <subtitle>Cybersecurity, Information Security, Risk Assessment, Digital Investigations, Security Consulting, AML/CFT Compliance &amp; Safe AI Services in Damascus, Syria.</subtitle>
+  <link href="https://rasad.sy/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://rasad.sy/" rel="alternate" type="text/html" />
+  <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+  <id>https://rasad.sy/</id>
+  <updated>2026-12-06T00:00:00Z</updated>
+  <author>
+    <name>RASAD (رَصَد)</name>
+    <uri>https://rasad.sy/</uri>
+  </author>
+
+  <entry>
+    <title>RASAD (رَصَد) — 4-Language Site, Direct Consultation Line &amp; Six Core Services</title>
+    <link href="https://rasad.sy/" rel="alternate" type="text/html" />
+    <id>https://rasad.sy/#release-2026-12-06</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>Overview of RASAD's six core services (Cybersecurity, Information Security, Risk Assessment, Digital Investigations, Security Consulting, and safe AI Services), AML/CFT compliance support, direct consultation line (+963 989 834 620) and email (info@rasad.sy) across Arabic, English, French, and German editions.</summary>
+  </entry>
+</feed>

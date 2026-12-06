@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+  xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+
+  <url>
+    <loc>https://rasad.sy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rasad.sy/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rasad.sy/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/" />
+
+    <video:video>
+      <video:thumbnail_loc>https://rasad.sy/assets/img/poster_01.jpg</video:thumbnail_loc>
+      <video:title>RASAD — Cybersecurity | الأمن السيبراني</video:title>
+      <video:description>Protecting your networks, systems, applications and data. We test your defences within an authorized scope.</video:description>
+      <video:content_loc>https://rasad.sy/assets/video/RASAD_01_Cybersecurity.mp4</video:content_loc>
+      <video:duration>99</video:duration>
+      <video:publication_date>2026-12-02T00:00:00Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://rasad.sy/assets/img/poster_02.jpg</video:thumbnail_loc>
+      <video:title>RASAD — Information Security | أمن المعلومات</video:title>
+      <video:description>Protecting the information itself. We classify it by sensitivity and organize who can access what.</video:description>
+      <video:content_loc>https://rasad.sy/assets/video/RASAD_02_Information_Security.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-02T00:00:00Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://rasad.sy/assets/img/poster_03.jpg</video:thumbnail_loc>
+      <video:title>RASAD — Risk Assessment | تقييم المخاطر</video:title>
+      <video:description>Showing you where to act first. We deliver a prioritized plan.</video:description>
+      <video:content_loc>https://rasad.sy/assets/video/RASAD_03_Risk_Assessment.mp4</video:content_loc>
+      <video:duration>124</video:duration>
+      <video:publication_date>2026-12-02T00:00:00Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://rasad.sy/assets/img/poster_04.jpg</video:thumbnail_loc>
+      <video:title>RASAD — Digital Investigations | التحقيقات الرقمية</video:title>
+      <video:description>Answering what really happened. We collect and preserve evidence and rebuild the timeline.</video:description>
+      <video:content_loc>https://rasad.sy/assets/video/RASAD_04_Digital_Forensics.mp4</video:content_loc>
+      <video:duration>93</video:duration>
+      <video:publication_date>2026-12-02T00:00:00Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://rasad.sy/assets/img/poster_05.jpg</video:thumbnail_loc>
+      <video:title>RASAD — Security Consulting | الاستشارات الأمنية</video:title>
+      <video:description>Helping you plan and decide. We prepare security and crisis plans.</video:description>
+      <video:content_loc>https://rasad.sy/assets/video/RASAD_05_Security_Consulting.mp4</video:content_loc>
+      <video:duration>91</video:duration>
+      <video:publication_date>2026-12-02T00:00:00Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+
+    <video:video>
+      <video:thumbnail_loc>https://rasad.sy/assets/img/poster_06.jpg</video:thumbnail_loc>
+      <video:title>RASAD — AI Services | خدمات الذكاء الاصطناعي</video:title>
+      <video:description>AI is the basis of every business today. We help you use it safely. Private Arabic-English assistants on your own documents; document search and workflow automation; AI-assisted authorized testing and incident support; and more.</video:description>
+      <video:content_loc>https://rasad.sy/assets/video/RASAD_06_AI_Services.mp4</video:content_loc>
+      <video:duration>101</video:duration>
+      <video:publication_date>2026-12-02T00:00:00Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rasad.sy/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rasad.sy/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/fr/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rasad.sy/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rasad.sy/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/de/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://rasad.sy/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://rasad.sy/de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/cybersecurity/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/cybersecurity/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/cybersecurity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/cybersecurity/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/cybersecurity/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/cybersecurity/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/cybersecurity/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/cybersecurity/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/information-security/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/information-security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/information-security/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/information-security/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/information-security/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/information-security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/information-security/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/information-security/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/risk-assessment/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/risk-assessment/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/risk-assessment/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/risk-assessment/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/risk-assessment/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/risk-assessment/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/risk-assessment/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/risk-assessment/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/digital-investigations/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/digital-investigations/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/digital-investigations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/digital-investigations/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/digital-investigations/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/digital-investigations/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/digital-investigations/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/digital-investigations/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/security-consulting/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/security-consulting/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/security-consulting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/security-consulting/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/security-consulting/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/security-consulting/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/security-consulting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/security-consulting/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/ai-services/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/ai-services/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/ai-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/ai-services/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/ai-services/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/ai-services/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/ai-services/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/ai-services/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/services/aml-cft/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/aml-cft/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/aml-cft/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/aml-cft/" />
+  </url>
+
+  <url>
+    <loc>https://rasad.sy/en/services/aml-cft/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://rasad.sy/services/aml-cft/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://rasad.sy/en/services/aml-cft/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rasad.sy/services/aml-cft/" />
+  </url>
+
+</urlset>

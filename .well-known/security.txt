@@ -1,0 +1,5 @@
+# https://rasad.sy/.well-known/security.txt (RFC 9116)
+Contact: mailto:info@rasad.sy
+Expires: 2027-11-30T00:00:00.000Z
+Preferred-Languages: ar, en, fr, de
+Canonical: https://rasad.sy/.well-known/security.txt

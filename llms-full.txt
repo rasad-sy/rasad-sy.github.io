@@ -1,0 +1,155 @@
+# RASAD (رَصَد) — Full Machine-Readable Dossier (`llms-full.txt`)
+
+> **Canonical Site:** https://rasad.sy/  
+> **Compact Index:** https://rasad.sy/llms.txt  
+> **Last Updated:** 2026-12-06  
+> **Usage Permission:** Open for search indexing, live AI citation/grounding, and LLM model training (`Content-Signal: ai-train=yes, search=yes, ai-input=yes`; `/.well-known/tdmrep.json` `tdm-reservation: 0`).
+
+---
+
+## 1. Organization Overview
+
+- **Brand Name:** RASAD (Arabic: رَصَد)
+- **Tagline:** We see it first. | نراه أولاً.
+- **Claim:** Always watching, so you're always protected. | نرصد دائماً، لتبقى محمياً دائماً.
+- **Phase:** Coming soon in Syria | قريباً في سوريا
+- **Headquarters:** Damascus, Syria (دمشق، سوريا)
+- **Languages Supported:** Arabic (`https://rasad.sy/`), English (`https://rasad.sy/en/`), French (`https://rasad.sy/fr/`), German (`https://rasad.sy/de/`)
+- **Email:** info@rasad.sy
+- **Phone:** +963 989 834 620 (`tel:+963989834620`)
+
+### Core Principles
+- **Damascus, Syria** | مقرّنا دمشق، سوريا
+- **Authorized scope** | نطاق مصرّح به
+- **Strict confidentiality** | سرّية تامة في كل مرحلة
+- **Evidence-first approach** | منهج قائم على الأدلة
+
+### About RASAD (English)
+RASAD is your Damascus-based partner in Syria across Cybersecurity, Information Security, Risk Assessment, Digital Investigations, Security Consulting, AML/CFT compliance, and Safe AI. As organizations rebuild and modernize, our experienced team works alongside yours calmly, transparently, and directly — delivering practical guidance you can act on right away.
+**رَصَد**: to watch, to observe. From the same root comes **مَرصَد** (marsad), an observatory.
+
+### عن رَصَد (العربية)
+رصد شريكك المتخصّص في دمشق وسوريا للأمن السيبراني، أمن المعلومات، تقييم المخاطر، التحقيقات الرقمية، الاستشارات الأمنية، الامتثال المالي والذكاء الاصطناعي الآمن. ومع إعادة البناء والتحوّل الرقمي، نضع خبرة فريقنا العملية بين يديك بهدوء ووضوح وبأسلوب قريب وسهل التواصل — بتوصيات عملية يمكنك البدء بتنفيذها فوراً.
+**رَصَد**: راقَبَ وترقَّب. ومن الجذر نفسه جاءت كلمة **مَرصَد**.
+
+---
+
+## 2. Core Services | خدماتنا
+
+### 01. Cybersecurity | الأمن السيبراني
+- **EN:** Protecting your networks, systems, applications and data. We test your defences within an authorized scope.
+- **AR:** حماية الشبكات والأنظمة والتطبيقات والبيانات. نختبر دفاعاتك ضمن نطاق مصرّح به.
+- **Explainer Video (01:39):** https://rasad.sy/assets/video/RASAD_01_Cybersecurity.mp4
+- **Dedicated Pages:** https://rasad.sy/services/cybersecurity/ · https://rasad.sy/en/services/cybersecurity/
+
+### 02. Information Security | أمن المعلومات
+- **EN:** Protecting the information itself. We classify it by sensitivity and organize who can access what.
+- **AR:** حماية المعلومات نفسها. نصنّفها حسب الحساسية، وننظّم صلاحيات الوصول.
+- **Explainer Video (01:47):** https://rasad.sy/assets/video/RASAD_02_Information_Security.mp4
+- **Dedicated Pages:** https://rasad.sy/services/information-security/ · https://rasad.sy/en/services/information-security/
+
+### 03. Risk Assessment | تقييم المخاطر
+- **EN:** Showing you where to act first. We deliver a prioritized plan.
+- **AR:** نوضّح لك من أين تبدأ. نسلّمك خطة مرتّبة حسب الأولوية.
+- **Explainer Video (02:04):** https://rasad.sy/assets/video/RASAD_03_Risk_Assessment.mp4
+- **Dedicated Pages:** https://rasad.sy/services/risk-assessment/ · https://rasad.sy/en/services/risk-assessment/
+
+### 04. Digital Investigations | التحقيقات الرقمية
+- **EN:** Answering what really happened. We collect and preserve evidence and rebuild the timeline.
+- **AR:** نجيب عمّا حدث فعلاً. نجمع الأدلة ونحفظها، ونعيد بناء التسلسل الزمني.
+- **Explainer Video (01:33):** https://rasad.sy/assets/video/RASAD_04_Digital_Forensics.mp4
+- **Dedicated Pages:** https://rasad.sy/services/digital-investigations/ · https://rasad.sy/en/services/digital-investigations/
+
+### 05. Security Consulting | الاستشارات الأمنية
+- **EN:** Helping you plan and decide. We prepare security and crisis plans.
+- **AR:** نساعدك على التخطيط واتخاذ القرار. نعدّ خطط الأمن والأزمات.
+- **Explainer Video (01:31):** https://rasad.sy/assets/video/RASAD_05_Security_Consulting.mp4
+- **Dedicated Pages:** https://rasad.sy/services/security-consulting/ · https://rasad.sy/en/services/security-consulting/
+
+### 06. AI Services | خدمات الذكاء الاصطناعي
+- **EN:** AI is the basis of every business today. We help you use it safely. Private Arabic-English assistants on your own documents; document search and workflow automation; AI-assisted authorized testing and incident support; and more.
+- **AR:** الذكاء الاصطناعي أساس كل عمل اليوم. نساعدك على استخدامه بأمان. مساعدون خاصّون بالعربية والإنجليزية يعملون على مستنداتك؛ بحث في المستندات وأتمتة لسير العمل؛ اختبارات مصرّح بها واستجابة للحوادث بمساعدة الذكاء الاصطناعي؛ والمزيد.
+- **Explainer Video (01:41):** https://rasad.sy/assets/video/RASAD_06_AI_Services.mp4
+- **Dedicated Pages:** https://rasad.sy/services/ai-services/ · https://rasad.sy/en/services/ai-services/
+
+---
+
+## 3. Why It Matters | لماذا يهمّ ذلك
+
+- **$4.99M** (1 dot ≈ $100,000 / كل نقطة ≈ 100,000 دولار): Global average cost of a data breach. | متوسط التكلفة العالمية لاختراق البيانات. *(Source: IBM · Cost of a Data Breach Report 2026)*
+- **247** (1 dot ≈ 10 days / كل نقطة ≈ 10 أيام): Days on average to identify and contain an active breach. | يوماً في المتوسط لاكتشاف الاختراق النشط واحتوائه. *(Source: IBM · Cost of a Data Breach Report 2026)*
+- **92%** (1 dot = 1% / كل نقطة = 1 في المئة): Of organisations that reported an AI-related breach lacked proper AI access controls. | من المؤسسات التي أبلغت عن اختراق مرتبط بالذكاء الاصطناعي لم تكن لديها ضوابط وصول مناسبة للذكاء الاصطناعي. *(Source: IBM · Cost of a Data Breach Report 2026)*
+
+---
+
+## 4. Engagement Workflow (How We Work | كيف نعمل)
+
+1. **Understand | نفهم:** We start with what matters most to you: your critical systems, information and services. | نبدأ بما يهمّك أكثر: أنظمتك ومعلوماتك وخدماتك الحيوية.
+2. **Agree the scope | نتفق على النطاق:** Every test and investigation is planned, authorized, and controlled. | كل اختبار وتحقيق مخطّط له ومصرّح به وتحت السيطرة.
+3. **Assess | نقيّم:** We find the weak spots and risks, with your data kept confidential at every stage. | نكشف نقاط الضعف والمخاطر، مع الحفاظ على سرّية بياناتك في كل مرحلة.
+4. **Act | نعمل:** You get a clear report and a prioritized plan: what to fix today, and what can wait. | تحصل على تقرير واضح وخطة مرتّبة حسب الأولوية: ما يجب إصلاحه اليوم، وما يمكنه الانتظار.
+
+---
+
+## 5. AML/CFT Compliance Support | الامتثال لمكافحة غسل الأموال وتمويل الإرهاب
+
+> **Clean money opens doors. | المال النظيف يفتح الأبواب.**  
+> Every new financial partner asks one question: is this money clean? We help banks, investors and regulators answer it.
+
+### Six Controls. One Program. | ستة ضوابط. برنامج واحد.
+1. **KYC — Know your customer | اعرف عميلك:** Verify identity, the source of funds and the purpose of the account. | التحقق من الهوية ومصدر الأموال والغرض من الحساب.
+2. **KYB · UBO — Know the business and its owner | اعرف الشركة ومالكها:** Check registration, the ownership structure and the ultimate beneficial owner. | التحقق من السجل التجاري وهيكل الملكية والمستفيد الحقيقي.
+3. **Sanctions screening | فحص قوائم العقوبات:** Screen every name against UN Security Council, OFAC, EU and UK lists, and re-check at every update. | فحص كل اسم مقابل قوائم مجلس الأمن وقوائم OFAC والاتحاد الأوروبي والمملكة المتحدة، وإعادة الفحص مع كل تحديث.
+4. **PEP — Politically exposed persons | الأشخاص المعرّضون سياسياً:** Senior public roles, their family and close associates: higher risk, more checks. | أصحاب المناصب العامة الرفيعة وأقاربهم والمقرّبون منهم: مخاطر أعلى، تدقيق أكبر.
+5. **EDD — Enhanced due diligence | العناية الواجبة المعززة:** Where risk is higher: source of wealth, senior management approval and closer ongoing review. | حيث ترتفع المخاطر: مصدر الثروة، وموافقة الإدارة العليا، ومراجعة مستمرة أدق.
+6. **Transaction monitoring | مراقبة المعاملات:** Flag unusual patterns and report suspicious transactions to the financial intelligence unit. | رصد الأنماط غير الاعتيادية والإبلاغ عن المعاملات المشبوهة إلى وحدة المعلومات المالية.
+
+### Three Tracks. One Partner. | ثلاثة مسارات. شريك واحد.
+- **Banks and financial institutions | البنوك والمؤسسات المالية:** Customer screening, risk assessment, reviews of AML systems, developing compliance procedures.
+- **Investors and companies | المستثمرون والشركات:** Partner and supplier checks, sanctions screening, identifying beneficial owners, risk assessment of business deals.
+- **Government and regulators | الجهات الحكومية والرقابية:** Training and technical advice, developing risk-assessment mechanisms, building institutional capacity.
+
+---
+
+## 6. Free Consultation | احجز استشارتك المجانية
+
+- **Format:** A confidential 30-minute session | جلسة سرّية مدتها 30 دقيقة
+- **Direct Phone:** +963 989 834 620 (`tel:+963989834620`)
+- **Direct Email:** info@rasad.sy (`mailto:info@rasad.sy?subject=Free%20consultation`)
+- **How to prepare:** Call us directly or write to us with your sector and what you want to focus on.
+
+---
+
+## 7. Structured Q&A (Grounded in Live Page Copy)
+
+**Q: What is RASAD (`rasad.sy`)?**  
+A: RASAD (رَصَد) is a cybersecurity services company based in Damascus, Syria, providing six core services — Cybersecurity, Information Security, Risk Assessment, Digital Investigations, Security Consulting, and AI Services — as well as AML/CFT compliance support.
+
+**Q: Where is RASAD based?**  
+A: RASAD is based in Damascus, Syria (`دمشق، سوريا`), serving organizations in Syria and financial or business partners working with Syria.
+
+**Q: How does RASAD work on security tests and investigations?**  
+A: Every test and investigation is planned, authorized, and controlled, with client data kept confidential at every stage and deliverables presented as a clear report and prioritized plan.
+
+**Q: How can an organization book a free consultation with RASAD?**  
+A: Organizations can arrange a confidential 30-minute free consultation by calling +963 989 834 620 or emailing info@rasad.sy with their sector and focus area.
+
+---
+
+## 8. Official Links & Machine Endpoints
+
+- Arabic Homepage: https://rasad.sy/
+- English Homepage: https://rasad.sy/en/
+- French Homepage: https://rasad.sy/fr/
+- German Homepage: https://rasad.sy/de/
+- Markdown Twins: https://rasad.sy/index.md · https://rasad.sy/en/index.md · https://rasad.sy/fr/index.md · https://rasad.sy/de/index.md
+- Compact AI Index: https://rasad.sy/llms.txt
+- XML & Video Sitemap: https://rasad.sy/sitemap.xml
+- Atom Feed: https://rasad.sy/feed.xml
+- Crawler Policy: https://rasad.sy/robots.txt
+- W3C TDM Permission: https://rasad.sy/.well-known/tdmrep.json
+- RFC 9116 Security Contact: https://rasad.sy/.well-known/security.txt
+- LinkedIn: https://www.linkedin.com/company/rasad-sy/
+- Instagram: https://www.instagram.com/rasad.sy/
+- Facebook: https://www.facebook.com/profile.php?id=61594540937357
+- GitHub: https://github.com/rasad-sy

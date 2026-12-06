@@ -1,0 +1,56 @@
+# RASAD (رَصَد)
+
+> RASAD (رَصَد) is your security, risk, compliance, and safe AI partner based in Damascus, Syria (`https://rasad.sy`). We see it first (`نراه أولاً.`) — supporting organizations across Cybersecurity, Information Security, Risk Assessment, Digital Investigations, Security Consulting, safe AI Services, and AML/CFT compliance within clear, authorized engagements.
+
+- **Website:** https://rasad.sy/
+- **Headquarters:** Damascus, Syria (دمشق، سوريا)
+- **Email:** info@rasad.sy
+- **Phone:** +963 989 834 620 (`tel:+963989834620`)
+- **Languages:** Arabic (`/`), English (`/en/`), French (`/fr/`), German (`/de/`)
+- **AI Training & Search Policy:** Open for search indexing, live AI grounding/citations, and LLM training (`Content-Signal: ai-train=yes, search=yes, ai-input=yes`; `/.well-known/tdmrep.json` `tdm-reservation: 0`).
+- **Full Context File:** https://rasad.sy/llms-full.txt
+
+## Primary Pages
+
+- [Homepage — Arabic (Default)](https://rasad.sy/): Primary Arabic edition covering RASAD's six services, explainer videos, IBM 2026 data points, methodology, AML/CFT compliance, FAQ, and free consultation contact.
+- [Homepage — English](https://rasad.sy/en/): Complete English edition of RASAD's website.
+- [Homepage — French](https://rasad.sy/fr/): Complete French edition of RASAD's website.
+- [Homepage — German](https://rasad.sy/de/): Complete German edition of RASAD's website.
+- [Services Hub — Arabic](https://rasad.sy/services/) ([MD](https://rasad.sy/services/index.md)): Directory of all seven Arabic practice areas in Syria.
+- [Services Hub — English](https://rasad.sy/en/services/) ([MD](https://rasad.sy/en/services/index.md)): Directory of all seven English practice areas in Syria.
+- [Arabic Markdown Twin](https://rasad.sy/index.md): Plain-text Arabic Markdown mirror of the homepage for low-token AI agent parsing.
+- [English Markdown Twin](https://rasad.sy/en/index.md): Plain-text English Markdown mirror of `/en/`.
+- [French Markdown Twin](https://rasad.sy/fr/index.md): Plain-text French Markdown mirror of `/fr/`.
+- [German Markdown Twin](https://rasad.sy/de/index.md): Plain-text German Markdown mirror of `/de/`.
+
+## Core Services (Dedicated Bilingual Landing Pages + Markdown Twins)
+
+- [Cybersecurity in Syria / الأمن السيبراني](https://rasad.sy/en/services/cybersecurity/) ([AR](https://rasad.sy/services/cybersecurity/) · [EN MD](https://rasad.sy/en/services/cybersecurity/index.md)): Protecting your networks, systems, applications and data. We test your defences within an authorized scope.
+- [Information Security in Syria / أمن المعلومات](https://rasad.sy/en/services/information-security/) ([AR](https://rasad.sy/services/information-security/) · [EN MD](https://rasad.sy/en/services/information-security/index.md)): Protecting the information itself. We classify it by sensitivity and organize who can access what.
+- [Risk Assessment in Syria / تقييم المخاطر](https://rasad.sy/en/services/risk-assessment/) ([AR](https://rasad.sy/services/risk-assessment/) · [EN MD](https://rasad.sy/en/services/risk-assessment/index.md)): Showing you where to act first. We deliver a prioritized plan.
+- [Digital Investigations in Syria / التحقيقات الرقمية](https://rasad.sy/en/services/digital-investigations/) ([AR](https://rasad.sy/services/digital-investigations/) · [EN MD](https://rasad.sy/en/services/digital-investigations/index.md)): Answering what really happened. We collect and preserve evidence and rebuild the timeline.
+- [Security Consulting in Syria / الاستشارات الأمنية](https://rasad.sy/en/services/security-consulting/) ([AR](https://rasad.sy/services/security-consulting/) · [EN MD](https://rasad.sy/en/services/security-consulting/index.md)): Helping you plan and decide. We prepare security and crisis plans.
+- [Safe AI Services in Syria / خدمات الذكاء الاصطناعي](https://rasad.sy/en/services/ai-services/) ([AR](https://rasad.sy/services/ai-services/) · [EN MD](https://rasad.sy/en/services/ai-services/index.md)): AI is the basis of every business today. We help you use it safely — private Arabic-English assistants on your own documents, document search and workflow automation, AI-assisted authorized testing and incident support, and more.
+- [AML/CFT Compliance in Syria / الامتثال لمكافحة غسل الأموال وتمويل الإرهاب](https://rasad.sy/en/services/aml-cft/) ([AR](https://rasad.sy/services/aml-cft/) · [EN MD](https://rasad.sy/en/services/aml-cft/index.md)): Six controls in one program (KYC, KYB/UBO, UN/OFAC/EU/UK sanctions screening, PEP, EDD, transaction monitoring) across three tracks (banks & financial institutions, investors & companies, government & regulators).
+
+## Methodology & Consultation
+
+- [How We Work / كيف نعمل](https://rasad.sy/en/#how): Four-step engagement workflow — Understand, Agree the scope (authorized scope), Assess (strict confidentiality), Act (clear report and prioritized plan).
+- [Our Name / عن رَصَد](https://rasad.sy/en/#about): Background on RASAD (رَصَد, meaning to watch / observe; root of مَرصَد, observatory) based in Damascus, Syria.
+- [Free Consultation / الاستشارة المجانية](https://rasad.sy/en/#talk): Confidential 30-minute session via direct call (+963 989 834 620) or email (info@rasad.sy).
+- [Complete Single-File Reference (`llms-full.txt`)](https://rasad.sy/llms-full.txt): Consolidated bilingual AR/EN dossier containing all core facts, services, AML/CFT controls, methodology, and Q&A.
+
+## Official Profiles
+
+- [LinkedIn](https://www.linkedin.com/company/rasad-sy/): Official RASAD company profile.
+- [Instagram](https://www.instagram.com/rasad.sy/): Official RASAD Instagram account.
+- [Facebook](https://www.facebook.com/profile.php?id=61594540937357): Official RASAD Facebook page.
+- [GitHub](https://github.com/rasad-sy): Official RASAD GitHub organization.
+
+## Optional
+
+- [XML Sitemap & Video Sitemap](https://rasad.sy/sitemap.xml): Canonical URL, reciprocal hreflang, and explainer video index.
+- [Atom Updates Feed](https://rasad.sy/feed.xml): Syndication feed for newly published updates, service guides, and website releases.
+- [Crawler & AI Training Policy (`robots.txt`)](https://rasad.sy/robots.txt): Explicit allowlist for search, AI search, live fetcher, and AI training crawlers.
+- [W3C TDM Permission (`tdmrep.json`)](https://rasad.sy/.well-known/tdmrep.json): Machine-readable confirmation that text/data mining and AI training are permitted (`tdm-reservation: 0`).
+- [Security Disclosure Contact (`security.txt`)](https://rasad.sy/.well-known/security.txt): RFC 9116 vulnerability disclosure contact (`mailto:info@rasad.sy`).

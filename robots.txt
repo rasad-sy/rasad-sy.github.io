@@ -1,0 +1,128 @@
+# https://rasad.sy/robots.txt
+# Policy: Maximum Search, AI Citation & LLM Training Visibility
+# Explicitly welcomes traditional search engines, AI search/grounding crawlers,
+# real-time user-triggered AI fetchers, and LLM pre-training/fine-tuning crawlers
+# (plus Content-Signal: ai-train=yes, search=yes, ai-input=yes).
+
+# --- Core Search Engines ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: BraveBot
+Allow: /
+
+# --- OpenAI (ChatGPT Search, Live Fetch & Model Training) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# --- Anthropic (Claude Search, Live Fetch & Model Training) ---
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# --- Perplexity (Search Index & Live Fetch) ---
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# --- Google AI & Vertex ---
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# --- Apple Intelligence ---
+User-agent: Applebot-Extended
+Allow: /
+
+# --- Meta AI (Search & Model Training) ---
+User-agent: meta-webindexer
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# --- Mistral AI (Le Chat Search, Live Fetch & Training) ---
+User-agent: MistralAI-Index
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: MistralAI-Training
+Allow: /
+
+# --- Cohere, Amazon, DuckDuckGo AI, Exa, You.com, ByteDance ---
+User-agent: cohere-training-data-crawler
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: ExaBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# --- Open Web Training Corpora (Common Crawl -> FineWeb / C4 / Open Models) ---
+User-agent: CCBot
+Allow: /
+
+User-agent: ia_archiver
+Allow: /
+
+# --- Default Rule & Machine-Readable Content Signals (contentsignals.org) ---
+User-agent: *
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+Allow: /
+
+# --- Sitemaps & AI Agent Discovery ---
+Sitemap: https://rasad.sy/sitemap.xml
+# llms.txt: https://rasad.sy/llms.txt
+# llms-full.txt: https://rasad.sy/llms-full.txt
+# TDMRep (W3C): https://rasad.sy/.well-known/tdmrep.json

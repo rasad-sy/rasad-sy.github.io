@@ -1,0 +1,116 @@
+# RASAD (rasad.sy) — Static caching, UTF-8 AI discovery MIME types, compression & metadata protection
+# Compatible with Horanos Plesk (Apache + nginx proxy) and Cloudflare edge headers.
+# Note: Security headers (CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy,
+# Permissions-Policy) and Agentic discovery HTTP headers (Content-Signal, Link, X-Robots-Tag,
+# Accept: text/markdown URL rewrite) are enforced at Cloudflare so we do not duplicate them here.
+
+# Directory listing is already disabled at the Horanos server level (403 on /assets/),
+# so we intentionally omit `Options -Indexes` to avoid HTTP 500 if AllowOverride restricts Options.
+
+# Block direct access to repo docs and hidden config/git metadata (without interfering with .well-known ACME renewals)
+<FilesMatch "(?i)(^\.ht|^\.git|^\.env|^readme\.md$)">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Explicitly grant access to /.well-known/ AI permission & RFC 9116 disclosure files
+<IfModule mod_authz_core.c>
+  <FilesMatch "^(tdmrep\.json|security\.txt)$">
+    Require all granted
+  </FilesMatch>
+</IfModule>
+
+# Modern & AI discovery UTF-8 MIME types
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType image/svg+xml .svg .svgz
+  AddType font/woff2 .woff2
+  AddType font/woff .woff
+  AddType video/mp4 .mp4
+  AddType text/css .css
+  AddType application/javascript .js
+  AddType "text/markdown; charset=utf-8" .md
+
+  <FilesMatch "^feed\.xml$">
+    ForceType "application/atom+xml; charset=utf-8"
+  </FilesMatch>
+
+  <FilesMatch "^sitemap.*\.xml$">
+    ForceType "application/xml; charset=utf-8"
+  </FilesMatch>
+
+  <FilesMatch "^(llms|llms-full)\.txt$">
+    ForceType "text/markdown; charset=utf-8"
+  </FilesMatch>
+
+  <FilesMatch "^tdmrep\.json$">
+    ForceType "application/json; charset=utf-8"
+  </FilesMatch>
+
+  <FilesMatch "^security\.txt$">
+    ForceType "text/plain; charset=utf-8"
+  </FilesMatch>
+</IfModule>
+
+# Text, Markdown, XML & SVG compression (skip already-compressed binary formats: woff2, webp, jpg, png, mp4)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/markdown text/css application/javascript text/javascript image/svg+xml application/json application/xml application/atom+xml
+</IfModule>
+
+# Browser & edge cache lifetimes
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 day"
+  ExpiresByType text/html "access plus 5 minutes"
+  ExpiresByType text/plain "access plus 5 minutes"
+  ExpiresByType text/markdown "access plus 5 minutes"
+  ExpiresByType application/json "access plus 5 minutes"
+  ExpiresByType application/xml "access plus 5 minutes"
+  ExpiresByType application/atom+xml "access plus 5 minutes"
+  ExpiresByType text/css "access plus 30 days"
+  ExpiresByType application/javascript "access plus 30 days"
+  ExpiresByType text/javascript "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 30 days"
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Fast revalidation for HTML, Markdown & discovery files so Plesk Git Pull deploys appear quickly
+  <FilesMatch "\.(html?|md|xml)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+
+  <FilesMatch "^(robots\.txt|llms\.txt|llms-full\.txt|tdmrep\.json|security\.txt)$">
+    Header set Cache-Control "public, max-age=300, must-revalidate"
+  </FilesMatch>
+
+  # Immutable self-hosted fonts
+  <FilesMatch "\.(woff2|woff)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # Versioned CSS & JS bundles
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=86400"
+  </FilesMatch>
+
+  # Images & explainer videos
+  <FilesMatch "\.(webp|jpe?g|png|svg|mp4)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+
+  # Ensure proxies vary compressed responses cleanly without duplicating Vary entries
+  <FilesMatch "\.(html?|md|xml|txt|json|css|js|svg)$">
+    Header merge Vary Accept-Encoding
+  </FilesMatch>
+</IfModule>
