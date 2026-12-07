@@ -28,10 +28,11 @@ We cover six integrated controls: KYC, KYB/UBO ownership verification, UN/OFAC/E
 We support three tracks: banks and financial institutions, investors and companies, and government and regulatory bodies.
 
 **How can a bank or investor start an AML/CFT discussion with RASAD?**  
-Call +963 989 834 620 directly or email info@rasad.sy to schedule a confidential 30-minute free consultation.
+Message +963 989 834 620 on WhatsApp or email info@rasad.sy to schedule a confidential 30-minute free consultation (we apologize — RASAD currently accepts message requests only and does not accept phone calls).
 
 ## Book your free consultation
 
 - A confidential 30-minute session
-- Phone: [+963 989 834 620](tel:+963989834620)
+- WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Email: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.

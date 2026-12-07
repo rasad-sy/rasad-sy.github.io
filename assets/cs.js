@@ -3,7 +3,7 @@
 // 2) Fixed canvas dot-field with zero forced reflows (ResizeObserver + cached scrollY + batched alpha paths).
 // 3) Sticky glass topbar scroll state + active section highlight (IntersectionObserver).
 // 4) Six services: single-source-of-text detail card (PC hover / phone bottom sheet), WebP+JPG poster fallback, native <dialog> video player.
-// 5) 1-click email & phone copy pills (Clipboard API + CSP-safe fallback) with localized screen-reader feedback.
+// 5) 1-click email & WhatsApp copy pills (Clipboard API + CSP-safe fallback) with localized screen-reader feedback.
 // 6) Subtle desktop card spotlight (cached rects, CSSOM custom properties, zero reflow).
 (() => {
   'use strict';
@@ -51,7 +51,7 @@
     }
   }
 
-  /* ===================================================================== 1-click email & phone copy */
+  /* ===================================================================== 1-click email & WhatsApp copy */
   function fallbackCopy(text) {
     const ta = doc.createElement('textarea');
     ta.value = text;
@@ -65,9 +65,9 @@
     return ok;
   }
   const COPIED_TPL = {
-    ar: { email: v => `تم نسخ البريد الإلكتروني ${v}`, phone: v => `تم نسخ رقم الهاتف ${v}` },
+    ar: { email: v => `تم نسخ البريد الإلكتروني ${v}`, phone: v => `تم نسخ رقم واتساب ${v}` },
     en: { email: v => `Copied ${v}`, phone: v => `Copied ${v}` },
-    fr: { email: v => `Adresse ${v} copiée`, phone: v => `Numéro ${v} copié` },
+    fr: { email: v => `Adresse ${v} copiée`, phone: v => `Numéro WhatsApp ${v} copié` },
     de: { email: v => `${v} kopiert`, phone: v => `${v} kopiert` }
   };
   const srLive = $('#sr-live');

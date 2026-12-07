@@ -27,10 +27,11 @@ Yes. RASAD is headquartered in Damascus, Syria and supports organizations operat
 Every engagement begins with an agreed, authorized scope so testing remains planned, controlled, and confidential at every stage.
 
 **How do we start a cybersecurity assessment with RASAD?**  
-Book a free confidential 30-minute consultation by calling +963 989 834 620 or emailing info@rasad.sy.
+Book a free confidential 30-minute consultation by messaging +963 989 834 620 on WhatsApp or emailing info@rasad.sy (we apologize — RASAD currently accepts message requests only and does not accept phone calls).
 
 ## Book your free consultation
 
 - A confidential 30-minute session
-- Phone: [+963 989 834 620](tel:+963989834620)
+- WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Email: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.

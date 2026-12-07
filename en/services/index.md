@@ -16,5 +16,6 @@
 ## Book your free consultation
 
 - A confidential 30-minute session
-- Phone: [+963 989 834 620](tel:+963989834620)
+- WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Email: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.

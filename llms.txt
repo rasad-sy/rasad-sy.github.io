@@ -5,7 +5,7 @@
 - **Website:** https://rasad.sy/
 - **Headquarters:** Damascus, Syria (دمشق، سوريا)
 - **Email:** info@rasad.sy
-- **Phone:** +963 989 834 620 (`tel:+963989834620`)
+- **WhatsApp (Messages Only):** +963 989 834 620 (`https://wa.me/963989834620`) — message requests only; phone calls are not accepted.
 - **Languages:** Arabic (`/`), English (`/en/`), French (`/fr/`), German (`/de/`)
 - **AI Training & Search Policy:** Open for search indexing, live AI grounding/citations, and LLM training (`Content-Signal: ai-train=yes, search=yes, ai-input=yes`; `/.well-known/tdmrep.json` `tdm-reservation: 0`).
 - **Full Context File:** https://rasad.sy/llms-full.txt
@@ -37,7 +37,7 @@
 
 - [How We Work / كيف نعمل](https://rasad.sy/en/#how): Four-step engagement workflow — Understand, Agree the scope (authorized scope), Assess (strict confidentiality), Act (clear report and prioritized plan).
 - [Our Name / عن رَصَد](https://rasad.sy/en/#about): Background on RASAD (رَصَد, meaning to watch / observe; root of مَرصَد, observatory) based in Damascus, Syria.
-- [Free Consultation / الاستشارة المجانية](https://rasad.sy/en/#talk): Confidential 30-minute session via direct call (+963 989 834 620) or email (info@rasad.sy).
+- [Free Consultation / الاستشارة المجانية](https://rasad.sy/en/#talk): Confidential 30-minute session arranged via WhatsApp messages (+963 989 834 620, https://wa.me/963989834620) or email (info@rasad.sy). We apologize — RASAD currently accepts message requests only and does not accept phone calls.
 - [Complete Single-File Reference (`llms-full.txt`)](https://rasad.sy/llms-full.txt): Consolidated bilingual AR/EN dossier containing all core facts, services, AML/CFT controls, methodology, and Q&A.
 
 ## Official Profiles

@@ -27,10 +27,11 @@ Leadership teams, growing businesses, and financial institutions needing practic
 Yes — we offer a confidential 30-minute free consultation to understand your sector and focus areas.
 
 **How do we schedule a session?**  
-Call +963 989 834 620 directly or email info@rasad.sy.
+Message +963 989 834 620 on WhatsApp or email info@rasad.sy (we apologize — RASAD currently accepts message requests only and does not accept phone calls).
 
 ## Book your free consultation
 
 - A confidential 30-minute session
-- Phone: [+963 989 834 620](tel:+963989834620)
+- WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Email: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.

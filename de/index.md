@@ -103,9 +103,10 @@ RASAD ist Ihr Partner mit Sitz in Damaskus für Cybersicherheit, Informationssic
 ## 05 · Buchen Sie Ihre kostenlose Beratung
 
 - Ein vertrauliches 30-Minuten-Gespräch
-- Ob erste kurze Frage, KI-Projekt, Compliance-Prüfung oder umfassender Schutz — rufen Sie uns direkt an oder schreiben Sie uns für ein unkompliziertes Gespräch.
-- Kostenlose Beratung anrufen: [+963 989 834 620](tel:+963989834620)
+- Ob erste kurze Frage, KI-Projekt, Compliance-Prüfung oder umfassender Schutz — schreiben Sie uns direkt per WhatsApp oder E-Mail für einen unkomplizierten Austausch.
+- Per WhatsApp schreiben: [+963 989 834 620](https://wa.me/963989834620)
 - Schreiben Sie uns: [info@rasad.sy](mailto:info@rasad.sy)
+- Wir bitten um Entschuldigung — RASAD nimmt derzeit ausschließlich Nachrichtenanfragen entgegen und akzeptiert keine Telefonanrufe.
 
 ## Folgen Sie uns
 

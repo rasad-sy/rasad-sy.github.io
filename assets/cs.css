@@ -1004,7 +1004,7 @@ html[dir="ltr"] .ctl-top { justify-content: flex-start; }
 .etym { margin: 18px 0 0; padding-top: 14px; border-top: 1px dashed rgba(212, 170, 92, .24); text-shadow: 0 1px 16px rgba(5, 8, 13, .95); font-size: 14px; color: var(--muted); }
 .etym b { color: var(--gold); font-weight: 700; }
 
-/* ===== 05 · free consultation & dual contact pills (email + phone) ===== */
+/* ===== 05 · free consultation & dual contact pills (email + WhatsApp) ===== */
 .talk {
   padding: clamp(30px, 5.5vw, 56px) 23px;
   text-align: center;
@@ -1063,8 +1063,19 @@ html[dir="ltr"] .ctl-top { justify-content: flex-start; }
   gap: 10px;
   max-width: 100%;
 }
+.wa-notice {
+  margin: 0;
+  max-width: min(54ch, 100%);
+  border: 0;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.sp-hero .wa-notice { margin: 14px 0 0; }
+.foot-wa-note { max-width: min(34ch, 100%); font-size: 12.5px; line-height: 1.58; }
 
-/* reusable executive contact pill (email & phone) + 1-click copy with overlay vector hairline */
+/* reusable executive contact pill (email & WhatsApp) + 1-click copy with overlay vector hairline */
 .contact-pill {
   position: relative;
   display: inline-flex;
@@ -1277,6 +1288,7 @@ html[dir="ltr"] .foot-h { font-family: PlexMono, monospace; font-size: 11px; let
 @media (max-width: 379px) {
   .talk { padding-inline: 12px; }
   .talk-cta-row .btn { padding: 11px 16px; font-size: 13.5px; }
+  .wa-notice { font-size: 12.5px; }
   .contact-link { padding: 9px 10px; gap: 6px; font-size: 11.5px; letter-spacing: .01em; }
   .contact-ico { width: 14px; height: 14px; }
   .copy-btn { min-width: 92px; padding: 9px 8px; gap: 5px; font-size: 11px; }
@@ -1438,6 +1450,8 @@ html[dir="ltr"] .foot-h { font-family: PlexMono, monospace; font-size: 11px; let
   .name-art { width: 300px; }
   .name-ar { font-size: 80px; }
   .talk-sub { font-size: 18px; }
+  .wa-notice { font-size: 15.5px; }
+  .foot-wa-note { font-size: 14px; }
   .lockup { width: 290px; }
   .claim { font-size: 18px; }
   .player { width: min(1500px, 80vw); }

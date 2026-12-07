@@ -103,9 +103,10 @@ RASAD is your Damascus-based partner in Syria across Cybersecurity, Information 
 ## 05 · Book your free consultation
 
 - A confidential 30-minute session
-- Whether you have a quick first question, an AI workflow, a compliance review, or full security protection — call or write to us directly for a straightforward conversation.
-- Call for free consultation: [+963 989 834 620](tel:+963989834620)
+- Whether you have a quick first question, an AI workflow, a compliance review, or full security protection — message us on WhatsApp or email us directly for a straightforward conversation.
+- Message us on WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Write to us: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.
 
 ## Follow us
 

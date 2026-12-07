@@ -27,10 +27,11 @@ Before launching new digital systems, during modernization, or whenever leadersh
 A clear report and a prioritized plan showing what to address immediately and what can follow.
 
 **How can we schedule a free risk consultation?**  
-Call +963 989 834 620 or email info@rasad.sy for a confidential 30-minute session.
+Message +963 989 834 620 on WhatsApp or email info@rasad.sy for a confidential 30-minute session (we apologize — RASAD currently accepts message requests only and does not accept phone calls).
 
 ## Book your free consultation
 
 - A confidential 30-minute session
-- Phone: [+963 989 834 620](tel:+963989834620)
+- WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Email: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.

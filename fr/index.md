@@ -103,9 +103,10 @@ RASAD est votre partenaire à Damas en cybersécurité, sécurité de l’inform
 ## 05 · Réservez votre consultation gratuite
 
 - Une séance confidentielle de 30 minutes
-- Pour une première question simple, un projet d’IA, une revue de conformité ou une protection complète — appelez-nous ou écrivez-nous directement.
-- Appeler pour une consultation gratuite: [+963 989 834 620](tel:+963989834620)
+- Pour une première question simple, un projet d’IA, une revue de conformité ou une protection complète — écrivez-nous sur WhatsApp ou par e-mail.
+- Écrivez-nous sur WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Écrivez-nous: [info@rasad.sy](mailto:info@rasad.sy)
+- Veuillez nous excuser — RASAD accepte uniquement les demandes par message pour le moment et n’accepte pas les appels téléphoniques.
 
 ## Suivez-nous
 

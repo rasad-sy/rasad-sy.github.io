@@ -27,10 +27,11 @@ Yes. We design private assistants that work cleanly across both Arabic and Engli
 Deploying AI without access controls creates data exposure risks; RASAD builds AI workflows with security controls from the start.
 
 **How can we explore safe AI for our organization?**  
-Book a free 30-minute confidential consultation by calling +963 989 834 620 or emailing info@rasad.sy.
+Book a free 30-minute confidential consultation by messaging +963 989 834 620 on WhatsApp or emailing info@rasad.sy (we apologize — RASAD currently accepts message requests only and does not accept phone calls).
 
 ## Book your free consultation
 
 - A confidential 30-minute session
-- Phone: [+963 989 834 620](tel:+963989834620)
+- WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Email: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.

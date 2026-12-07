@@ -27,10 +27,11 @@ It preserves digital evidence and rebuilds the exact timeline so you know what r
 All work is governed by a clear authorized scope with strict confidentiality across every stage.
 
 **How do we contact RASAD for an investigation consultation?**  
-Call +963 989 834 620 directly or write to info@rasad.sy for a confidential 30-minute session.
+Message +963 989 834 620 on WhatsApp or write to info@rasad.sy for a confidential 30-minute session (we apologize — RASAD currently accepts message requests only and does not accept phone calls).
 
 ## Book your free consultation
 
 - A confidential 30-minute session
-- Phone: [+963 989 834 620](tel:+963989834620)
+- WhatsApp: [+963 989 834 620](https://wa.me/963989834620)
 - Email: [info@rasad.sy](mailto:info@rasad.sy)
+- We apologize — RASAD currently accepts message requests only and does not accept phone calls.
