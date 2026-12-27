@@ -1,0 +1,15 @@
+Self-Hosted Open-Source Fonts (SIL Open Font License 1.1)
+=========================================================
+All fonts served locally from /assets/fonts/ with zero external CDN requests.
+
+1. Noto Kufi Arabic (Variable WOFF2, wght 100..900)
+   Copyright 2022 The Noto Project Authors — SIL Open Font License, Version 1.1
+   https://github.com/notofonts/arabic
+
+2. Space Grotesk (Variable WOFF2, wght 300..700, latin + latin-ext)
+   Copyright 2020 The Space Grotesk Project Authors (Florian Karsten) — SIL Open Font License, Version 1.1
+   https://github.com/floriankarsten/space-grotesk
+
+3. JetBrains Mono (Variable WOFF2, wght 100..800, latin + latin-ext)
+   Copyright 2020 JetBrains s.r.o. — SIL Open Font License, Version 1.1
+   https://github.com/JetBrains/JetBrainsMono

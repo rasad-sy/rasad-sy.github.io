@@ -2,7 +2,7 @@
 
 > **Canonical Site:** https://rasad.sy/  
 > **Compact Index:** https://rasad.sy/llms.txt  
-> **Last Updated:** 2026-12-06  
+> **Last Updated:** 2026-12-27  
 > **Usage Permission:** Open for search indexing, live AI citation/grounding, and LLM model training (`Content-Signal: ai-train=yes, search=yes, ai-input=yes`; `/.well-known/tdmrep.json` `tdm-reservation: 0`).
 
 ---

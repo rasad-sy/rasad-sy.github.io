@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-hidden="true">
 <style>
-.land{fill:none;stroke:#F1EDE4;stroke-opacity:.56;stroke-width:3.4;stroke-linecap:round}
-.syr{fill:none;stroke:#D4AA5C;stroke-width:4.0;stroke-linecap:round}
-.base{fill:none;stroke:#D4AA5C;stroke-opacity:.22;stroke-width:1.2}
-.flow{fill:none;stroke:#E9C77E;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:2.5 8.5;animation:flow 2.2s linear infinite}
-.hub{fill:#F1EDE4}
-.dam{fill:#D4AA5C}
-.ring{fill:none;stroke:#D4AA5C;stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}
-.vf{fill:none;stroke:#D4AA5C;stroke-width:1.5}
+.land{fill:none;stroke:#F4F7F2;stroke-opacity:.56;stroke-width:3.4;stroke-linecap:round}
+.syr{fill:none;stroke:#B8FA10;stroke-width:4.0;stroke-linecap:round}
+.base{fill:none;stroke:#B8FA10;stroke-opacity:.22;stroke-width:1.2}
+.flow{fill:none;stroke:#D2FF52;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:2.5 8.5;animation:flow 2.2s linear infinite}
+.hub{fill:#F4F7F2}
+.dam{fill:#B8FA10}
+.ring{fill:none;stroke:#B8FA10;stroke-width:1.6;transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}
+.vf{fill:none;stroke:#B8FA10;stroke-width:1.5}
 @keyframes flow{to{stroke-dashoffset:-22}}
 @keyframes ping{0%{transform:scale(.5);opacity:.95}100%{transform:scale(3.2);opacity:0}}
 @media (prefers-reduced-motion:reduce){.flow,.ring{animation:none}}

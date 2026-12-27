@@ -15,7 +15,7 @@
   const finePtr = matchMedia('(pointer: fine)').matches;
   const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
   const TAU = 6.2832;
-  const GOLD = '212,170,92', DOTC = '196,206,218', WAVEC = '232,196,120';
+  const GOLD = '184,250,16', DOTC = '174,186,178', WAVEC = '206,255,71';
 
   /* ===================================================================== language route & legacy ?lang= redirect */
   const LANG_PATHS = { ar: '/', en: '/en/', fr: '/fr/', de: '/de/' };
@@ -251,7 +251,7 @@
       if (hudCv.width !== hw || hudCv.height !== hh) { hudCv.width = hw; hudCv.height = hh; }
       hudG.setTransform(dpr, 0, 0, dpr, 0, 0);
       hudG.direction = 'ltr';
-      hudG.font = '400 11px PlexMono, monospace';
+      hudG.font = '400 11px RasadMono, monospace';
       hudG.textAlign = 'left';
       hudKey = '';
     }
@@ -375,7 +375,7 @@
           hudG.clearRect(0, 0, HUD_W, HUD_H);
           hudG.fillStyle = `rgba(${GOLD},.88)`;
           hudG.fillText(`X ${String(gc).padStart(3, '0')}  Y ${String(gr2).padStart(3, '0')}`, 0, 12);
-          hudG.fillStyle = 'rgba(196,206,218,.58)';
+          hudG.fillStyle = 'rgba(180,190,184,.62)';
           hudG.fillText(`SIG ${sig}%`, 0, 27);
         }
         g.drawImage(hudCv, ease.x + LENS * 0.72 + 8, ease.y - LENS * 0.72 - 12, HUD_W, HUD_H);
